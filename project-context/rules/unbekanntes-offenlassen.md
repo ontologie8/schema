@@ -1,0 +1,1 @@
+Fehlende Angaben bleiben unbekannt.

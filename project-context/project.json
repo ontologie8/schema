@@ -1,0 +1,995 @@
+{
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\schema",
+  "id": "github-ofunk-ontologie8-schema-e3d2f422",
+  "documents": [
+    {
+      "documentId": "b6eda56b81bc56a555c0eed8f7345829c3012fc4bbd2e984100e23248b9720f9",
+      "revision": "a8b322d119f2cbe2b1a1d6bd1d48edfa1b8b03b2f3dfb463f6d2ab86a3a67613",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\AGENTS.md",
+      "path": "documents/b6eda56b81bc-AGENTS.md",
+      "originalContentHash": "04feb52b75fc88f21c5bc015a7bf82e94cc2e7f780ec0062cc139e696c166ef4"
+    },
+    {
+      "documentId": "7c49b563037c4954c35baa8ef4e11047f27002e9959a5491b771081d4d362037",
+      "revision": "c00713a5e644f30b555762ed48ee063cff907696d7f746b40447b9e059a818e2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\bestand-historie.md",
+      "path": "documents/7c49b563037c-bestand-historie.md",
+      "originalContentHash": "b21ffa47a0fc7bdc0a77de56c2816d5419553e0ace4410fd3fdcf4bc03892230"
+    },
+    {
+      "documentId": "efa0e8b446f437a1714be9131713bb85b142c385e97548838bba10223918b4ad",
+      "revision": "bbf98717c7525677a432c366637645890185e4310fa6f5f646e2344fce862872",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\modelldaten-austauschen.md",
+      "path": "documents/efa0e8b446f4-modelldaten-austauschen.md",
+      "originalContentHash": "622d7f219ae73fbe09db3e6a35bd17cef640cfbfb29fd40d9f49dc32355fbe37"
+    },
+    {
+      "documentId": "ec5e9a8d6096136d142c5c1ef03bc352dda51906a22ca5850e0e77188e06492e",
+      "revision": "e591cf40be5e8ae1803ce9e8e28f64e9e39413120e47bab6e7be9a0500dafb5b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\nachweise-pruefen.md",
+      "path": "documents/ec5e9a8d6096-nachweise-pruefen.md",
+      "originalContentHash": "06cca5d6046dff2fb1973dadd505bfcd0c996e8c93b084f91b6df4de580555f2"
+    },
+    {
+      "documentId": "4c00f8f7f4302c9988bcf6b35d58092dd13ea7c220351ab98de184e76349f081",
+      "revision": "f244fb47592e94bf0f67f30a7533d70d2ffe3159c5ab1b75d0a80cb293f50f75",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\qualitaet-pruefen.md",
+      "path": "documents/4c00f8f7f430-qualitaet-pruefen.md",
+      "originalContentHash": "3d383fce770dd310de07c9742c85817e01a7ed86b92cd3068cb991fd992bc8c2"
+    },
+    {
+      "documentId": "8ff2f21dddb21b41f274a8f3952cdde7ec36ec0f526f8ac874fb6e1554f42984",
+      "revision": "6a5b424ddb111441602db906b4668a459b71b3cac2e88468fceae737d75b2242",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\README.md",
+      "path": "documents/8ff2f21dddb2-README.md",
+      "originalContentHash": "fda2b08ebe098187b7275719245c0464ec7dc4ca93cc6b425c71d6e1f10519a3"
+    },
+    {
+      "documentId": "39390a3c654887ec28581fcada6156c12de58917b26c18efc543e6d65215a7c8",
+      "revision": "b488c3b99504f7c218efc2debbe70014870b1ba5ecc371ee2602d8b024f7c6e4",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\szenarien-pruefen.md",
+      "path": "documents/39390a3c6548-szenarien-pruefen.md",
+      "originalContentHash": "a44d06003769f06b06257a3b320807dfbec1cae4487fff48688a5fbd17626678"
+    },
+    {
+      "documentId": "7f1dc9900e6c28cc29544db21525d7891d21c5adabd90aa6c753b20bdb836f6b",
+      "revision": "bd9cbc873f7c3d0179abc01f8e53a3a7ffd7d8da9f33d29c65bdcdab7a408d2e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\aufgaben\\werte-bestimmen.md",
+      "path": "documents/7f1dc9900e6c-werte-bestimmen.md",
+      "originalContentHash": "51a9832513d772b7ce6b9ba63944abdea9ebbb02029df92e8718173c3172c450"
+    },
+    {
+      "documentId": "687adcef795697e5dcc4cbc18739884d0361ad5b39c958c1fe0e7448e1bff188",
+      "revision": "39541dcb69fe33ac60b197aad345494432756521eecf9b9823b04efe0e925a5b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\bekleidung.md",
+      "path": "documents/687adcef7956-bekleidung.md",
+      "originalContentHash": "e4f6a46521d2666e3f0eb50abff1bc57ea0dd3b1fe4cf177aa6dede57c1c7926"
+    },
+    {
+      "documentId": "67c06a794db1138e0fac5f310480e5128b727c3f0f78041049768452d8190f16",
+      "revision": "1daeb2e38545d883d0a4d930cb521fac360e8f90661e6d1a51142f497ff547a5",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\erbrecht-nachlass.md",
+      "path": "documents/67c06a794db1-erbrecht-nachlass.md",
+      "originalContentHash": "b317d01f0083b3b8db1c7114f5919aa54f8e96d27569be52b7f8e8361bc3a134"
+    },
+    {
+      "documentId": "2906e758345d91446beba8161a55a72b9a3f6d2c09a2fa4348814af1546ff39c",
+      "revision": "46eb94553dbb6ed8e5d0bae2351c8d05986a5db60bbbea4f492550f93aaa18e9",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\fahrzeuge.md",
+      "path": "documents/2906e758345d-fahrzeuge.md",
+      "originalContentHash": "d487d9502d19a4a733e4c4a35e0db08c8ed641b686816fcbed05521a50f00660"
+    },
+    {
+      "documentId": "4e4baaeafce192837e38c03136060ed6affe42f643a9ecb9a684e73464c615ea",
+      "revision": "a2045aac899261f520a1c81a40cb4220c2efac5e078dcd7b1c156b1413c50218",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\modellqualitaet.md",
+      "path": "documents/4e4baaeafce1-modellqualitaet.md",
+      "originalContentHash": "c22f8b7c485211ccf0573de1bba31055cca723e07a0b1f4cd288dcc38ba467d4"
+    },
+    {
+      "documentId": "6982af37d3e1530fe5b49c1743666a43a3d552c7662cac1e8a612d94ee04c410",
+      "revision": "da704b1ecb1d0de42909b05222d0efdc8144c4ee898ec47860f84226c60065d6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\README.md",
+      "path": "documents/6982af37d3e1-README.md",
+      "originalContentHash": "935ca31feb6098cfaf18248bdfdcc945fb9f379ed70092ad03302def1415c7a0"
+    },
+    {
+      "documentId": "5b8e78d9069cdee569e02dfe2b67b93ec03fc289d28033f6eca8e69bfb98a256",
+      "revision": "704741564e8b148e047c957fe9ae600f22d7850b65697c45a5d49a6f3b44a3e2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\recht.md",
+      "path": "documents/5b8e78d9069c-recht.md",
+      "originalContentHash": "f023f990a09041175312de4d342ccd37f63d29b4d8721383df35a8d3d78d04c5"
+    },
+    {
+      "documentId": "66971e6c5a32055dde7c45b1552892b9b8fc584088dce5d869ee693bc5966a13",
+      "revision": "5a48c24c5461272b8f55b9dabae8e788915343d51ad080b34ce0e74b4e072a11",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\ressorts\\vermoegen-finanzen.md",
+      "path": "documents/66971e6c5a32-vermoegen-finanzen.md",
+      "originalContentHash": "175d4533ae10cf837781f9ac6b2209131355f09d9cdf4abe5454b60be407db66"
+    },
+    {
+      "documentId": "d41f4071396dc51e743340e1a2b349530ec98b9728ee3990c01987c262b5467c",
+      "revision": "c86fec2c170bdf085eee566f08660500c9f9bcd2e31efd162f2ce8405dcf871b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\bekleidungsberatung.md",
+      "path": "documents/d41f4071396d-bekleidungsberatung.md",
+      "originalContentHash": "349da1b3a49b571e246d80a514f989137eab4a446bcbaf279cea2c5a624f99d4"
+    },
+    {
+      "documentId": "0fc7fe53878cb6d29be1c5cfdc5d27f8180e1aa5bf7b5f16eaf30d88758523cf",
+      "revision": "9484c35c7a7efbf699f6e3c821e2ff62a6bb3c1367cdb87c9c6db5380947606e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\fahrzeugbewertung.md",
+      "path": "documents/0fc7fe53878c-fahrzeugbewertung.md",
+      "originalContentHash": "900ddd087356d5c5851a80b967bccbe6d6a6b15f91419a06017a1245d274d28f"
+    },
+    {
+      "documentId": "23b2814fdd67a2106d6817bd450439d7db99ba2e576a8d8fc499b8cc9b0af684",
+      "revision": "571a11ca9defa091b695e71f7a8db31d868411406ec70d977cce6f52548b4ff0",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\modellentwicklung.md",
+      "path": "documents/23b2814fdd67-modellentwicklung.md",
+      "originalContentHash": "a1cc09042579157284d357ff4be7edef80ad2e4c25edb3cab41fbac9a5d294fd"
+    },
+    {
+      "documentId": "4500afc358735fdb9be0871e2cd0ecbcd83b0655d885dca89dc5f15286741553",
+      "revision": "b76642aee61a6bf5ca79d5b66415527a868384ed964c496eef80be89c61ef68e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\notariat.md",
+      "path": "documents/4500afc35873-notariat.md",
+      "originalContentHash": "23f418eefb5f1fceb21e14635c23c713b7fba58929d7686ee670e38efe4f1906"
+    },
+    {
+      "documentId": "5634b2d4327b3a86b5a0873a01da54f2d9ae16b5f5f63d180fded774a06fcfd8",
+      "revision": "495ad70948fb0ab132a5de072245c17388f050a8bbf71e69ffbb71b606d68dec",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\README.md",
+      "path": "documents/5634b2d4327b-README.md",
+      "originalContentHash": "9bc344cf475331275bce647fdfcfecc72c3c49ddb7f0f8ba3ee153ddf8297459"
+    },
+    {
+      "documentId": "ce82a82d8a8f1475d2ee5baa758eaab07ce3765d2fd9e220b356fc15029e696d",
+      "revision": "ddc47cc8908b06c63a311ad535ce87ea626c5613fd6335956683a6877ceffab9",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\rechtsanwaltschaft.md",
+      "path": "documents/ce82a82d8a8f-rechtsanwaltschaft.md",
+      "originalContentHash": "3cd28e23386ae7349c24efb3559782b271dbb3b4bbc81b20f8f66f86c8216b69"
+    },
+    {
+      "documentId": "4a65d424176005e4ffc8c394c4c3933cf3495b46dc1316f77a30a6223f1ec631",
+      "revision": "508803df8e895801a6c14d65e63fb283999cbda12e92251cbc7d0ffe3fafd3ad",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\indizes\\rollen\\vermoegensverwaltung.md",
+      "path": "documents/4a65d4241760-vermoegensverwaltung.md",
+      "originalContentHash": "342e21204e988be88e25b31bad81ae7d2ac5cded175e8c1591cc075117b1be72"
+    },
+    {
+      "documentId": "13997d14499a8915d18aacb4a082db30eb0a8cf8f97d46183cbefb26e8f79b26",
+      "revision": "c19141254145f1c51b4a686848e55befa236ebf0610a1891b45cebf3e1e83efa",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\aktien.md",
+      "path": "documents/13997d14499a-aktien.md",
+      "originalContentHash": "7f6df4d8595a241606dc628ae407a753b96de58afd2f4f3ff573a4813e60b9cc"
+    },
+    {
+      "documentId": "11d0e7f16ed061970182a3b4d1bc84f3a01b77e2520fee371b40acff6e9466fc",
+      "revision": "391117da5b1aa7afbebf1fac1daecb8f2bf63111485645fc6ca349aa603a5663",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\auto.md",
+      "path": "documents/11d0e7f16ed0-auto.md",
+      "originalContentHash": "382714f53fcf50bb4599b67e34f67abe058f4b008fb9107d0aa342a896e0592b"
+    },
+    {
+      "documentId": "1f798bab94887c8ad34f67f2d679b24c5be52824e6bf578a2d058cdd030c8ca5",
+      "revision": "43df0bb4c4fcf539b7ab09d3c1ac134a80eff60c1b0b4cfac3ffd1d04b474c41",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\bekleidung.md",
+      "path": "documents/1f798bab9488-bekleidung.md",
+      "originalContentHash": "5c4b3f81a3a312ef3cf044ba3ddd74dfb39fac88506d7fb48c5f2a0efa078f70"
+    },
+    {
+      "documentId": "65c0c27b1a510b9d61e9b1355126c6611110ae91608f80c4761b93533f2abf04",
+      "revision": "9adedbd384155fc62a28de3b68e15355be641474d0849b26c5de834812b77a13",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\erbausschlagung.md",
+      "path": "documents/65c0c27b1a51-erbausschlagung.md",
+      "originalContentHash": "1580ff55804cd7a7295fb98510fdef9c3e1f1cf9249e1b8987fabc85d68f240d"
+    },
+    {
+      "documentId": "9f746ed1b7df5e3878b8897b892aad7624a0b50977dce3b932ffd9219697fb62",
+      "revision": "f3d873b18602e11b5840828a6c5c4df547b15f03c17bf827c2338d98c16cebb8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\p0-gesamt.md",
+      "path": "documents/9f746ed1b7df-p0-gesamt.md",
+      "originalContentHash": "ec2e9392d5ec32806b8286194226b733b77c7cc81ee03ce96be0b7263f201726"
+    },
+    {
+      "documentId": "3d07baa0755c33700e371d67e75bf6023c228e84e825da35df5204615817cd4c",
+      "revision": "b4db6e8ebf1297edeb9dfbfe5237b0fecda5a078d05178b8d0d4ba44bcf5390d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\katalog\\quellenbefunde.md",
+      "path": "documents/3d07baa0755c-quellenbefunde.md",
+      "originalContentHash": "0f799a4b171fdcfe2cbcab807b556ecf84d9f8578361ee532849ad654e55bf33"
+    },
+    {
+      "documentId": "ff30bf676a1edb032df1fa37051b650ddef851de16053465aae46d8e46ba274a",
+      "revision": "251a7f0f59b9a54072c339773d62af04c70399247d5bf2eab52581fac03f44c8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\anwendungsfaelle\\README.md",
+      "path": "documents/ff30bf676a1e-README.md",
+      "originalContentHash": "a160e008b9f6fd8251d0bd38b58fff3226c7438bd855f3d2dc14277efddb4c9f"
+    },
+    {
+      "documentId": "34798be5fa126a17568e37d7ffe89dc3fadd7b19ffd697d3b4052eeaaf0d57f4",
+      "revision": "942235ba61ae4c68c2b578b49a87cf445563209adb55dc6efe66a858a9af8194",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\AUTHORS.md",
+      "path": "documents/34798be5fa12-AUTHORS.md",
+      "originalContentHash": "8c0b3e33bd742c303666d178fa3d4e03036fd63ad8791849528deadb3625cac9"
+    },
+    {
+      "documentId": "8c236fb88e840ee593d88ad6a9a77857ff9b9b23d60d39ff9872334052bf48ec",
+      "revision": "f78a62c0547a86ba68856cc952a75a4685da4dbe1d381aa4659803df1c686fff",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\akzeptanz.md",
+      "path": "documents/8c236fb88e84-akzeptanz.md",
+      "originalContentHash": "7079de20a469c013a8e24bcc51ecfd41e450882b2059b0e937fd2db54daa6925"
+    },
+    {
+      "documentId": "e414d6c195424a262c892d838ce86164c47bc8ea6c6d9437788fb2d6d686ecf9",
+      "revision": "dc8c093b0ac890c0d56602c53618717772c4dd5c33913cb0359c9d087bc83a82",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\anwendungsfaelle\\erbausschlagung.md",
+      "path": "documents/e414d6c19542-erbausschlagung.md",
+      "originalContentHash": "b66758b25b958ffec80c4c6c7a76a91cb032a32196b2f134bb83d983aa363e05"
+    },
+    {
+      "documentId": "f711c61fb94e79b0e3fe93dbc26c9ed0b556cb1902042804fde0082f31025f38",
+      "revision": "24656117dffc408623b0e6b6fdf01bb53979da1bedb617ae66478a1f9f7a429e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\anwendungsfaelle\\zeitliche-referenzfaelle.md",
+      "path": "documents/f711c61fb94e-zeitliche-referenzfaelle.md",
+      "originalContentHash": "0bf71424d34a6f3c856d80991e8aa569aa8a9e6c43854d4af6c0c0bd863db30b"
+    },
+    {
+      "documentId": "87f12a5542bd3d5e89463867665a0c76d5f82b3ea45d726f2ad9aaf5a3fbfd35",
+      "revision": "71d858c8dc1b9752c26c93a5e9a363fed0dac8d6524017377c5968f9d16356e8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\berufsregister-und-gerichte.md",
+      "path": "documents/87f12a5542bd-berufsregister-und-gerichte.md",
+      "originalContentHash": "00469972e4471a1d96ab8df27128eee643ec7600728e31f9a8168864d09a1656"
+    },
+    {
+      "documentId": "d4846abf42021ae6558ad57b4d656e49d5dde053c6afd760fbf9c4fd240b8912",
+      "revision": "a465bcf49b3e4d5cd931c857222d62cfa26f7d35e3e5413b2d19025127b08762",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\ereignisszenarien.md",
+      "path": "documents/d4846abf4202-ereignisszenarien.md",
+      "originalContentHash": "c3a786d19521a88796b5155da3ef031dc4ddc9cef7bab06e7af1410c0e26a0ad"
+    },
+    {
+      "documentId": "639c480a08932246c4917e4219223492133d9107ca5899397e40a415176f85b0",
+      "revision": "0ab088cced465039dfc32e749dcfc95bdae5eaf9f8bbae2a13e7af2881698a05",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\fachmodule-und-versionen.md",
+      "path": "documents/639c480a0893-fachmodule-und-versionen.md",
+      "originalContentHash": "bd8be8a5af6428d46cd6d6ba54d6fbcd85d9f9e0de9d229bf2fbd3e87f0aa579"
+    },
+    {
+      "documentId": "752e275fc5550882a56a4ffa481cdda39e6a13e898e5fdfa4364b264fb066a41",
+      "revision": "61c5f1b6c9117f897ea7bb6e7afdd194be1a80594ca0ec912bdd0b6a1759afc6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\fallkatalog-und-navigation.md",
+      "path": "documents/752e275fc555-fallkatalog-und-navigation.md",
+      "originalContentHash": "21af5a95a8c3dfa287035cd6820533e596ad050bd49b896a1a01398ee511e662"
+    },
+    {
+      "documentId": "d077a150af802e5119c03bfde444eaa48d5eeb8c7c76f3ed93acadbe263b94ee",
+      "revision": "227386d046380adb54ce72c9316fb974f319fc34b5d0e8e5f2409d7573205239",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\gemeinsamer-sdlc.md",
+      "path": "documents/d077a150af80-gemeinsamer-sdlc.md",
+      "originalContentHash": "6657d23a0878966373baf95f5b09c46ac56820cb312276db1cad05ece3e70388"
+    },
+    {
+      "documentId": "ac6e3044076b31eda12c049c48e0760184b09908f9aae955ee6e720031820d84",
+      "revision": "5db011c41c277c9eb2f69a8aff06a2c1359e777ed6deb141e784cfd6060a6d05",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\lebenswelt-und-dokumentpruefung.md",
+      "path": "documents/ac6e3044076b-lebenswelt-und-dokumentpruefung.md",
+      "originalContentHash": "d70fcc98c4b226b6759dbf43a68dcade800a227f4401005aeec1540fc1370c51"
+    },
+    {
+      "documentId": "0c32c4bfd05cd29accb958ebc53a6c80bc977d4f2b977ed9cb638de94c6dfd12",
+      "revision": "9050f5904f26cdf19ad6da9bde7e332bae2119435cd4e585bf6ef005e70fe95f",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\lebenszyklus-arbeitsraeume.md",
+      "path": "documents/0c32c4bfd05c-lebenszyklus-arbeitsraeume.md",
+      "originalContentHash": "f270a3351f8abeb4d4d9e9adb7de47c23ea2a9b11d9dd044fd476af851bfc01d"
+    },
+    {
+      "documentId": "5ca3a1caf7b42f94088f047f8e46d669eaa0d243ebb7e644084ac09ce96bb6fe",
+      "revision": "64b4e711fdbd6ef4a7ac120f46c7ed56166db16ab52f83823675054b22b41061",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\mehrsprachige-werte.md",
+      "path": "documents/5ca3a1caf7b4-mehrsprachige-werte.md",
+      "originalContentHash": "c77b5ca9e60697b376120f5303a10d9b7cc1dd1e1402864f2d7e40698025ea5d"
+    },
+    {
+      "documentId": "178b01a0a16c4789d6b12fe4985c6a162f97a300ea3c18f8bf13278cea0c86c9",
+      "revision": "f2b4ba818d9f48745a3baed5980a92d1be1d5db872ec96fb34466c7b772e205d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\p0-pilot-benutzung.md",
+      "path": "documents/178b01a0a16c-p0-pilot-benutzung.md",
+      "originalContentHash": "889b67a6debf53cb8339e1c0232bb0c08cb18dd72826a52a4ead8fee6b5b0ece"
+    },
+    {
+      "documentId": "7fd72e21c32b84e513c9dba9a8c8e6017fffa49061cfd148c75411b95f4919d1",
+      "revision": "3ab485974673ea496c9f457f5ed53bfd5f7115d3d67251ad1b30c7a74be280e7",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\p0-schema-pilot.md",
+      "path": "documents/7fd72e21c32b-p0-schema-pilot.md",
+      "originalContentHash": "4f0b03856bf04b22425b225479926723b339f761003cf8439e0a42273538c6dd"
+    },
+    {
+      "documentId": "915e89920d3aba46472dac1b326794eda26bc13f54216c97cca40630c518328f",
+      "revision": "208f64d271b70850da6f95c7f7a955e3a13df83e9bb3e6911709c4931289eea9",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\p0-weltmodell.md",
+      "path": "documents/915e89920d3a-p0-weltmodell.md",
+      "originalContentHash": "f9e450d7c0b845bada4b3f5c1b4c0cb8dab5d6b5227270f03dea8d703f53a787"
+    },
+    {
+      "documentId": "5c53d659af0b35e790a90d831bd6d8fbfb6771290307e7e254e6834be8382429",
+      "revision": "48fcb6f8c6798362d2f3ef6a5e1aa21fdcdd4568895f3eda9b03cf2a56c31570",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\quellanbindungen-und-analyse.md",
+      "path": "documents/5c53d659af0b-quellanbindungen-und-analyse.md",
+      "originalContentHash": "0b6842dae515492e0b9452277b071c7d85768483c0b7fe9479c5b64c06674560"
+    },
+    {
+      "documentId": "87ca1cc3a709b1375b3f9a587ac044f06269236f85ed56c7dd3cdd408cc1bba3",
+      "revision": "b351ef667935394f1a7657d165fb0d3820668b5563a40eb7d9f16d08c8728f11",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\quellenbefunde-und-pruefnachweise.md",
+      "path": "documents/87ca1cc3a709-quellenbefunde-und-pruefnachweise.md",
+      "originalContentHash": "11a3e524edbac92a217443fbd8e5c6603b68ffd3886646479a07a71dedd340e3"
+    },
+    {
+      "documentId": "16aa74c60fc8fb4a8e6508cb5a4fd8eb1ef1418843d904d1edd3aa6c395c2697",
+      "revision": "f23d73b247e4272bd2c21a79ae7d57459fa4f1062b9c4cf3c2dfe12f3229f872",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\rechtsregelpilot-erbausschlagung.md",
+      "path": "documents/16aa74c60fc8-rechtsregelpilot-erbausschlagung.md",
+      "originalContentHash": "1d9143c2604f89bf4af6225f71937d05e2647ae729aa726bce7f9d3d3fa39fdb"
+    },
+    {
+      "documentId": "d52fc657b13a72898ca4d2d37317fb6bc7b4d8e7bb24c91b59e57d05ff79b4bb",
+      "revision": "f1e575c549157f743b1650c4d0ec414c3e40500bd77fdfe8552b7f0ce67ea524",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\referenzpruefer-pilot.md",
+      "path": "documents/d52fc657b13a-referenzpruefer-pilot.md",
+      "originalContentHash": "3b235580a0fa8d3b7bfad8f658d4b0dcfebdd12b893196cb0516cd5726eca60a"
+    },
+    {
+      "documentId": "b96d92c14611885b8817a2562b7aad294e7f08e0ac9813c2e148f89b27b90adb",
+      "revision": "4672f0361ad2a3231e0bca654cc27aa546b20d5e594a1b36077f21721b925d17",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\sac8-arbeitsbereiche.md",
+      "path": "documents/b96d92c14611-sac8-arbeitsbereiche.md",
+      "originalContentHash": "da9dfdf80927a8726e41397710ff118fabe737c5c587029a8789bb93c1d45e54"
+    },
+    {
+      "documentId": "8041308494c8e8a047464eed136cc9df2ae7348396537f55668def03de38ae9b",
+      "revision": "34bc1e1107f5a87c49b1dc82d41e1b778924f03a06732a9a96e2723d4a421f9e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\architektur\\zeit-und-bewertungen.md",
+      "path": "documents/8041308494c8-zeit-und-bewertungen.md",
+      "originalContentHash": "0022b62fd5d265c9a1364eba21c07fe7c969c48398555491730171435fcb6631"
+    },
+    {
+      "documentId": "674613048d691ee1d2aa1eec12375cd35addc48d831ffb33758a9c3a6a352142",
+      "revision": "2d2115d5ebac88124b2c39534b2b0ee5cdcaa4015bdad72318a5e32fcc0eeb8e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\piloten\\referenzpruefer-benutzung.md",
+      "path": "documents/674613048d69-referenzpruefer-benutzung.md",
+      "originalContentHash": "938e044210bf4325068b5c9565cc3f7b72cc3443639a248377af5977b081bf5e"
+    },
+    {
+      "documentId": "a6fe948fa436d80160328066fc183733b8ac9ec53a8891145d59266e5a085485",
+      "revision": "a82ae32e0c2f3a7fa3a377f910f5dd93c71cf5b94095cf44ca100f5018d0dd29",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\projekt.md",
+      "path": "documents/a6fe948fa436-projekt.md",
+      "originalContentHash": "c943554764ba4ac9c7bc818eea5cf3abeab17c3cf56768b5052bdfa7edc81a3a"
+    },
+    {
+      "documentId": "aaea6eec72c8a5cfa9c428f64cceb1b5b2e61183d874e81ebc25d0fff32aefcd",
+      "revision": "1798d65b25dcd2871c0dfd50069f1275ee1f344c470abf35c87223b767e362b2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\docs\\de\\recherche\\autofill-referenzdaten-und-adresshistorie-20261030.md",
+      "path": "documents/aaea6eec72c8-autofill-referenzdaten-und-adresshistorie-20261030.md",
+      "originalContentHash": "c330f9c404a05e26f51d4cc924900553fb55dd90cf5b951bbb12c179beed3f36"
+    },
+    {
+      "documentId": "9588c1aaea66a2df4a1683dee77a2a4e1a23728feef1f5962c8fb2d1c77775d0",
+      "revision": "ae1da086b7210104401b9c2c498ace5fe43fb0c4c073de213b29b3872c31f04c",
+      "generation": 1,
+      "kind": "startup-anchor",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\instructions.ttl",
+      "path": "documents/9588c1aaea66-instructions.ttl",
+      "originalContentHash": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "historicalSource": true
+    },
+    {
+      "documentId": "5e1851ff71a3abd6e1078a6be1a4c7cf3a2415caf497957d62c8cad4f07854a2",
+      "revision": "beb2eba8fbb55ec488023413af3d690343bd50e753df93e00de73b413f90f746",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\LICENSES\\README.md",
+      "path": "documents/5e1851ff71a3-README.md",
+      "originalContentHash": "6fbedda89a462e2e7e66340e051fb71fda5a66f9117231b923802e007daa95a8"
+    },
+    {
+      "documentId": "c54a3a72644ab7c12f3ee1676320740677e9406bac65ab4a744ddfdbfe218cb0",
+      "revision": "5e111853bbd4c6dbc8e967ca09e9c1ac10717ff237de1ff91f14989510600d39",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\pakete\\0.1.0\\README.md",
+      "path": "documents/c54a3a72644a-README.md",
+      "originalContentHash": "25340ba49184f3bb8ac4a3994932dcd741132645866eb28f8b084a507c906625"
+    },
+    {
+      "documentId": "c5d9df3dfb0681a43d4e2bdf1185f48b29ccf34920c5240f2ab2e7dee83c36d8",
+      "revision": "5328e7d18c25cd5461c53769618e613e31a2b2dc670ad202e586803bed8be1f6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\pakete\\0.1.1\\README.md",
+      "path": "documents/c5d9df3dfb06-README.md",
+      "originalContentHash": "11184a37f87c35b45e4d878431224a846cbba0e7d8744c25272999561bf7db7d"
+    },
+    {
+      "documentId": "e65a48390d9e3c15fa8990cd9a55e5bb6805c2b82b15b6786ee63408f8448a7d",
+      "revision": "1e4d5618a548b26bccb3b5fd8d470349cbe12c192823cc1604324521217c15b7",
+      "generation": 1,
+      "kind": "project-rdf",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\rdf\\knowledge.ttl",
+      "path": "documents/e65a48390d9e-knowledge.ttl",
+      "originalContentHash": "8098febf1852dbc44ca6d9b8c47a90638e6916842bfe3589d944c995872f7f05",
+      "historicalSource": true
+    },
+    {
+      "documentId": "77c26c8e01e6884f4bbf46b400ca767f0fc1799bda545fced0c5bf16284161bd",
+      "revision": "e40155abbc5cd339b2cfb3beda462c40b54bcbffa12592acea63142a9a03d6af",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\rdf\\README.md",
+      "path": "documents/77c26c8e01e6-README.md",
+      "originalContentHash": "9b6a9d65ae58ea77fd113625dc2e96c2f1a4e0f77bff215f7ac8a49e6b6b42e5"
+    },
+    {
+      "documentId": "32545c1c1bcfccd8c625772b68bf015774ed7a40fd8d5184afa1dad0aa003543",
+      "revision": "76b3adbca73fa6501509d26e0c5d871af29d432d88dc85b372126dc5d6c449ec",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\rdf\\regelstruktur-design.md",
+      "path": "documents/32545c1c1bcf-regelstruktur-design.md",
+      "originalContentHash": "41fa813490190b774dadfc11ce50350a02add7e75948da762d57d2ef57aae1a6"
+    },
+    {
+      "documentId": "d7a7d749359a9ca3f98dd73cb0ed6ffce18d80dbfe42d73397f41cc9e545085a",
+      "revision": "9329fb48a0f6b7b8f019af4974ed7f94c446324e8831cbbbe18131520a7e3176",
+      "generation": 1,
+      "kind": "project-shapes",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\rdf\\shapes.ttl",
+      "path": "documents/d7a7d749359a-shapes.ttl",
+      "originalContentHash": "722749660a79c434ae71e8a17a2e5b7e7f7c0276a15fb4a4d4eb96e3c7c6111b",
+      "historicalSource": true
+    },
+    {
+      "documentId": "ee171dbc2826220681049a8199ee28f622b4052de653c720eb2b57ba3f964967",
+      "revision": "99b8068258df512ebb2154ab14877a8e2a1dbe5e8414692e0879d331aaf28c6d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\README.md",
+      "path": "documents/ee171dbc2826-README.md",
+      "originalContentHash": "f32d76e2f670ef601fa8b42f9ab17a8c18ffcd6f5362a4aad4b8a9f9ff044efe"
+    },
+    {
+      "documentId": "496f34660a1463a0e225a24e67fd26c2af1e9aeae3f41e39290b6c6067117df4",
+      "revision": "99cdcbb397dfa58ae106e1013c2dd988b6860c7d0d7d4f1158f5a44298b145e7",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\roadmap\\de\\personen-nachlass-roadmap.md",
+      "path": "documents/496f34660a14-personen-nachlass-roadmap.md",
+      "originalContentHash": "ff9273a655643a986298ec38dca983270d06ee830d81c2c432dc10ceccf3ac64"
+    },
+    {
+      "documentId": "7dfa0a46f75151023d1e44166ab4fad50dc2319794bbb2aee48ac2b61b184959",
+      "revision": "cccdc1fa980243dc42232a661df183e055352fb4736192069ea64ba2b6476dec",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\schema\\roadmap\\GANTT.md",
+      "path": "documents/7dfa0a46f751-GANTT.md",
+      "originalContentHash": "57bd70fe5056fba0ea092cd89602e93ea6fbac2ca561e158066c8d2ae4efd85a"
+    }
+  ],
+  "rules": [
+    {
+      "id": "alte-betriebsregeln-ersetzen",
+      "label": "alte-betriebsregeln-ersetzen",
+      "path": "rules/alte-betriebsregeln-ersetzen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 8,
+      "skill": null
+    },
+    {
+      "id": "anwendungssprachen-offenlassen",
+      "label": "anwendungssprachen-offenlassen",
+      "path": "rules/anwendungssprachen-offenlassen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 26,
+      "skill": null
+    },
+    {
+      "id": "anwendungsverantwortung-wahren",
+      "label": "anwendungsverantwortung-wahren",
+      "path": "rules/anwendungsverantwortung-wahren.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 13,
+      "skill": null
+    },
+    {
+      "id": "auftrag-und-board-dokumentieren",
+      "label": "auftrag-und-board-dokumentieren",
+      "path": "rules/auftrag-und-board-dokumentieren.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 29,
+      "skill": null
+    },
+    {
+      "id": "autorisierte-zugaenge-verwenden",
+      "label": "autorisierte-zugaenge-verwenden",
+      "path": "rules/autorisierte-zugaenge-verwenden.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 34,
+      "skill": null
+    },
+    {
+      "id": "begriffsebenen-trennen",
+      "label": "begriffsebenen-trennen",
+      "path": "rules/begriffsebenen-trennen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 14,
+      "skill": null
+    },
+    {
+      "id": "codelizenz-agpl",
+      "label": "codelizenz-agpl",
+      "path": "rules/codelizenz-agpl.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 37,
+      "skill": null
+    },
+    {
+      "id": "dateiversionierung-pruefgrenze",
+      "label": "dateiversionierung-pruefgrenze",
+      "path": "rules/dateiversionierung-pruefgrenze.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 3,
+      "skill": null
+    },
+    {
+      "id": "dokumentationslizenz-und-hinweise",
+      "label": "dokumentationslizenz-und-hinweise",
+      "path": "rules/dokumentationslizenz-und-hinweise.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 38,
+      "skill": null
+    },
+    {
+      "id": "dokumentmigration-direkt-vorbereiten",
+      "label": "dokumentmigration-direkt-vorbereiten",
+      "path": "rules/dokumentmigration-direkt-vorbereiten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 30,
+      "skill": null
+    },
+    {
+      "id": "echtdaten-und-secrets-ausschliessen",
+      "label": "echtdaten-und-secrets-ausschliessen",
+      "path": "rules/echtdaten-und-secrets-ausschliessen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 35,
+      "skill": null
+    },
+    {
+      "id": "entwicklung-ohne-git",
+      "label": "entwicklung-ohne-git",
+      "path": "rules/entwicklung-ohne-git.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 2,
+      "skill": null
+    },
+    {
+      "id": "fachfreigaben-erhalten",
+      "label": "fachfreigaben-erhalten",
+      "path": "rules/fachfreigaben-erhalten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 10,
+      "skill": null
+    },
+    {
+      "id": "fachmodell-eigenstaendig",
+      "label": "fachmodell-eigenstaendig",
+      "path": "rules/fachmodell-eigenstaendig.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 12,
+      "skill": null
+    },
+    {
+      "id": "gemeinsame-dateiorte-erhalten",
+      "label": "gemeinsame-dateiorte-erhalten",
+      "path": "rules/gemeinsame-dateiorte-erhalten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 23,
+      "skill": null
+    },
+    {
+      "id": "historische-herkunft-erhalten",
+      "label": "historische-herkunft-erhalten",
+      "path": "rules/historische-herkunft-erhalten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 9,
+      "skill": null
+    },
+    {
+      "id": "implementierung-mit-designreview",
+      "label": "implementierung-mit-designreview",
+      "path": "rules/implementierung-mit-designreview.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 31,
+      "skill": null
+    },
+    {
+      "id": "inhalt-und-erwartungen-pruefen",
+      "label": "inhalt-und-erwartungen-pruefen",
+      "path": "rules/inhalt-und-erwartungen-pruefen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 40,
+      "skill": null
+    },
+    {
+      "id": "keine-parallelfassungen",
+      "label": "keine-parallelfassungen",
+      "path": "rules/keine-parallelfassungen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 21,
+      "skill": null
+    },
+    {
+      "id": "keine-remote-abschlussbedingung",
+      "label": "keine-remote-abschlussbedingung",
+      "path": "rules/keine-remote-abschlussbedingung.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 5,
+      "skill": null
+    },
+    {
+      "id": "keine-unbeauftragte-anmeldung",
+      "label": "keine-unbeauftragte-anmeldung",
+      "path": "rules/keine-unbeauftragte-anmeldung.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 33,
+      "skill": null
+    },
+    {
+      "id": "lokale-aenderungen-pruefen",
+      "label": "lokale-aenderungen-pruefen",
+      "path": "rules/lokale-aenderungen-pruefen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 32,
+      "skill": null
+    },
+    {
+      "id": "lokaler-arbeitsabschluss",
+      "label": "lokaler-arbeitsabschluss",
+      "path": "rules/lokaler-arbeitsabschluss.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 4,
+      "skill": null
+    },
+    {
+      "id": "modellrepraesentationen-unterscheiden",
+      "label": "modellrepraesentationen-unterscheiden",
+      "path": "rules/modellrepraesentationen-unterscheiden.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 17,
+      "skill": null
+    },
+    {
+      "id": "naechsten-schritt-nennen",
+      "label": "naechsten-schritt-nennen",
+      "path": "rules/naechsten-schritt-nennen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 41,
+      "skill": null
+    },
+    {
+      "id": "native-pflegequellen-erhalten",
+      "label": "native-pflegequellen-erhalten",
+      "path": "rules/native-pflegequellen-erhalten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 44,
+      "skill": null
+    },
+    {
+      "id": "personenmerge-vermeiden",
+      "label": "personenmerge-vermeiden",
+      "path": "rules/personenmerge-vermeiden.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 16,
+      "skill": null
+    },
+    {
+      "id": "projektordner-massgeblich",
+      "label": "projektordner-massgeblich",
+      "path": "rules/projektordner-massgeblich.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 1,
+      "skill": null
+    },
+    {
+      "id": "projektpflege-deutsch",
+      "label": "projektpflege-deutsch",
+      "path": "rules/projektpflege-deutsch.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 19,
+      "skill": null
+    },
+    {
+      "id": "projektstruktur-validieren",
+      "label": "projektstruktur-validieren",
+      "path": "rules/projektstruktur-validieren.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 39,
+      "skill": null
+    },
+    {
+      "id": "projekttexte-deutsch",
+      "label": "projekttexte-deutsch",
+      "path": "rules/projekttexte-deutsch.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 20,
+      "skill": null
+    },
+    {
+      "id": "provideraktionen-beauftragen",
+      "label": "provideraktionen-beauftragen",
+      "path": "rules/provideraktionen-beauftragen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 6,
+      "skill": null
+    },
+    {
+      "id": "rdf-aenderungen-pruefen-uebernehmen",
+      "label": "rdf-aenderungen-pruefen-uebernehmen",
+      "path": "rules/rdf-aenderungen-pruefen-uebernehmen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 43,
+      "skill": null
+    },
+    {
+      "id": "rdf-pflegequelle",
+      "label": "rdf-pflegequelle",
+      "path": "rules/rdf-pflegequelle.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 42,
+      "skill": null
+    },
+    {
+      "id": "releasepruefungen-erhalten",
+      "label": "releasepruefungen-erhalten",
+      "path": "rules/releasepruefungen-erhalten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 11,
+      "skill": null
+    },
+    {
+      "id": "sprachdimensionen-trennen",
+      "label": "sprachdimensionen-trennen",
+      "path": "rules/sprachdimensionen-trennen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 28,
+      "skill": null
+    },
+    {
+      "id": "sprachordner-verwenden",
+      "label": "sprachordner-verwenden",
+      "path": "rules/sprachordner-verwenden.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 22,
+      "skill": null
+    },
+    {
+      "id": "sprachstruktur-erweiterbar",
+      "label": "sprachstruktur-erweiterbar",
+      "path": "rules/sprachstruktur-erweiterbar.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 24,
+      "skill": null
+    },
+    {
+      "id": "synthetische-referenzdaten",
+      "label": "synthetische-referenzdaten",
+      "path": "rules/synthetische-referenzdaten.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 36,
+      "skill": null
+    },
+    {
+      "id": "textwerte-mit-sprachkennzeichen",
+      "label": "textwerte-mit-sprachkennzeichen",
+      "path": "rules/textwerte-mit-sprachkennzeichen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 27,
+      "skill": null
+    },
+    {
+      "id": "turtle-serialisierung",
+      "label": "turtle-serialisierung",
+      "path": "rules/turtle-serialisierung.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 18,
+      "skill": null
+    },
+    {
+      "id": "unbekanntes-offenlassen",
+      "label": "unbekanntes-offenlassen",
+      "path": "rules/unbekanntes-offenlassen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 15,
+      "skill": null
+    },
+    {
+      "id": "veroeffentlichung-pruefen",
+      "label": "veroeffentlichung-pruefen",
+      "path": "rules/veroeffentlichung-pruefen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 7,
+      "skill": null
+    },
+    {
+      "id": "weitere-sprachen-beauftragen",
+      "label": "weitere-sprachen-beauftragen",
+      "path": "rules/weitere-sprachen-beauftragen.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 25,
+      "skill": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "local-workflow",
+      "uri": "urn:local-project:github%2Fofunk%2Fontologie8%2Fschema:skill:local-workflow",
+      "description": "Local project instructions and active documentation",
+      "tasks": [],
+      "pathPrefixes": []
+    }
+  ],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\schema"
+  ]
+}

@@ -1,0 +1,3131 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\schema"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\schema",
+  "files": [
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/0c32c4bfd05c-lebenszyklus-arbeitsraeume.md",
+      "target": "documents/0c32c4bfd05c-lebenszyklus-arbeitsraeume.md",
+      "sha256": "96e58fe66a727da1beeb6ddee2e40807eeb17274c7d2d7a3851122fca57ae922",
+      "bytes": 10364
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/0fc7fe53878c-fahrzeugbewertung.md",
+      "target": "documents/0fc7fe53878c-fahrzeugbewertung.md",
+      "sha256": "d84adce31cb9897c1c78019ccec621c4cbce902da465a23ebe300cf68d86d2cd",
+      "bytes": 712,
+      "originalSha256": "900ddd087356d5c5851a80b967bccbe6d6a6b15f91419a06017a1245d274d28f",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/11d0e7f16ed0-auto.md",
+      "target": "documents/11d0e7f16ed0-auto.md",
+      "sha256": "286466f201e77fccdcae4bd49af6430b1c4ee5ebda2489302141110c4a0c35da",
+      "bytes": 1647,
+      "originalSha256": "382714f53fcf50bb4599b67e34f67abe058f4b008fb9107d0aa342a896e0592b",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../indizes/rollen/fahrzeugbewertung.md",
+          "to": "0fc7fe53878c-fahrzeugbewertung.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/aufgaben/bestand-historie.md",
+          "to": "7c49b563037c-bestand-historie.md"
+        },
+        {
+          "from": "../indizes/aufgaben/modelldaten-austauschen.md",
+          "to": "efa0e8b446f4-modelldaten-austauschen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/werte-bestimmen.md",
+          "to": "7f1dc9900e6c-werte-bestimmen.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/13997d14499a-aktien.md",
+      "target": "documents/13997d14499a-aktien.md",
+      "sha256": "47cb04a251a85f0057630d5c8f3afdd71dbc1c6b26c0c6eebca3492a97f7189d",
+      "bytes": 1703,
+      "originalSha256": "7f6df4d8595a241606dc628ae407a753b96de58afd2f4f3ff573a4813e60b9cc",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/rollen/vermoegensverwaltung.md",
+          "to": "4a65d4241760-vermoegensverwaltung.md"
+        },
+        {
+          "from": "../indizes/aufgaben/bestand-historie.md",
+          "to": "7c49b563037c-bestand-historie.md"
+        },
+        {
+          "from": "../indizes/aufgaben/szenarien-pruefen.md",
+          "to": "39390a3c6548-szenarien-pruefen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/werte-bestimmen.md",
+          "to": "7f1dc9900e6c-werte-bestimmen.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/16aa74c60fc8-rechtsregelpilot-erbausschlagung.md",
+      "target": "documents/16aa74c60fc8-rechtsregelpilot-erbausschlagung.md",
+      "sha256": "971db39e3f6ffdca838cbc85b529e9997925325b3c56e1df9e0d1f8baa576712",
+      "bytes": 17760,
+      "originalSha256": "e0ad39b3c2230d65e9b6904a0ac8a2d0df21f6dcc395251bb9f1a30968a16409",
+      "linkRebasing": [
+        {
+          "from": "../anwendungsfaelle/erbausschlagung.md",
+          "to": "../../docs/de/anwendungsfaelle/erbausschlagung.md"
+        },
+        {
+          "from": "quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        },
+        {
+          "from": "fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/178b01a0a16c-p0-pilot-benutzung.md",
+      "target": "documents/178b01a0a16c-p0-pilot-benutzung.md",
+      "sha256": "6a19b121fecc30f1784726e01a0c567073050449f06e04f57b78563d7c12069d",
+      "bytes": 6310,
+      "originalSha256": "d145cee58db6b9212019525904e8a05a2e6fecceab559f352e39c76cd5feefa9",
+      "linkRebasing": [
+        {
+          "from": "../../../modelle/kern/modell.schema.json",
+          "to": "../../modelle/kern/modell.schema.json"
+        },
+        {
+          "from": "../../../modelle/kern/begriffe.json",
+          "to": "../../modelle/kern/begriffe.json"
+        },
+        {
+          "from": "../../../register/module.json",
+          "to": "../../register/module.json"
+        },
+        {
+          "from": "../../../profile/anwendungsfaelle/p0-pilot.json",
+          "to": "../../profile/anwendungsfaelle/p0-pilot.json"
+        },
+        {
+          "from": "../../../requirements.txt",
+          "to": "../../requirements.txt"
+        },
+        {
+          "from": "../../../scripts/modellvertrag.py",
+          "to": "../../scripts/modellvertrag.py"
+        },
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "../../../abbildungen/formate/rdf.py",
+          "to": "../../abbildungen/formate/rdf.py"
+        },
+        {
+          "from": "../../../abbildungen/formate/vokabular.ttl",
+          "to": "../../abbildungen/formate/vokabular.ttl"
+        },
+        {
+          "from": "../../../abbildungen/formate/p0-rdf.json",
+          "to": "../../abbildungen/formate/p0-rdf.json"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/p0-pilot.json",
+          "to": "../../beispiele/synthetisch/p0-pilot.json"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/p0-erwartungen.json",
+          "to": "../../beispiele/synthetisch/p0-erwartungen.json"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/1f798bab9488-bekleidung.md",
+      "target": "documents/1f798bab9488-bekleidung.md",
+      "sha256": "7fa2c59503cc89046e90b3d04142b9b91fa2ec63a457e5bfe39bb5b388ee2094",
+      "bytes": 1633,
+      "originalSha256": "5c4b3f81a3a312ef3cf044ba3ddd74dfb39fac88506d7fb48c5f2a0efa078f70",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../indizes/rollen/bekleidungsberatung.md",
+          "to": "d41f4071396d-bekleidungsberatung.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/aufgaben/bestand-historie.md",
+          "to": "7c49b563037c-bestand-historie.md"
+        },
+        {
+          "from": "../indizes/aufgaben/modelldaten-austauschen.md",
+          "to": "efa0e8b446f4-modelldaten-austauschen.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/23b2814fdd67-modellentwicklung.md",
+      "target": "documents/23b2814fdd67-modellentwicklung.md",
+      "sha256": "688fde65e7347250fb8df62652c2759d573917d4707321814f2fa9d8667c61d2",
+      "bytes": 2056,
+      "originalSha256": "a1cc09042579157284d357ff4be7edef80ad2e4c25edb3cab41fbac9a5d294fd",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../../katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/2906e758345d-fahrzeuge.md",
+      "target": "documents/2906e758345d-fahrzeuge.md",
+      "sha256": "f0776428bf0fd93a8d8335ed4ca1c17d42ccdaeed282abb4061d80315b45b4c2",
+      "bytes": 1025,
+      "originalSha256": "d487d9502d19a4a733e4c4a35e0db08c8ed641b686816fcbed05521a50f00660",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/32545c1c1bcf-regelstruktur-design.md",
+      "target": "documents/32545c1c1bcf-regelstruktur-design.md",
+      "sha256": "41fa813490190b774dadfc11ce50350a02add7e75948da762d57d2ef57aae1a6",
+      "bytes": 5361
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/34798be5fa12-AUTHORS.md",
+      "target": "documents/34798be5fa12-AUTHORS.md",
+      "sha256": "7c56abccb74f242ce782bcab18bda4c1578038ed927a11fbc3036a7e3774858d",
+      "bytes": 140,
+      "originalSha256": "1fe67f39a0501f93b582afcc08f3c05f25ee295dbb026969e12b8e4d7cf70ea6",
+      "linkRebasing": [
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/39390a3c6548-szenarien-pruefen.md",
+      "target": "documents/39390a3c6548-szenarien-pruefen.md",
+      "sha256": "82d07423477df46cb0936df545f743d4eecf81c3edf487a1673201b2f63fee6f",
+      "bytes": 1125,
+      "originalSha256": "a44d06003769f06b06257a3b320807dfbec1cae4487fff48688a5fbd17626678",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/3d07baa0755c-quellenbefunde.md",
+      "target": "documents/3d07baa0755c-quellenbefunde.md",
+      "sha256": "b30cdfd90e8baa2f15c6a4df057e4c36d6d0bc24348f5577a3a2ca3a4b928171",
+      "bytes": 2075,
+      "originalSha256": "0f799a4b171fdcfe2cbcab807b556ecf84d9f8578361ee532849ad654e55bf33",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../indizes/ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/rollen/notariat.md",
+          "to": "4500afc35873-notariat.md"
+        },
+        {
+          "from": "../indizes/rollen/rechtsanwaltschaft.md",
+          "to": "ce82a82d8a8f-rechtsanwaltschaft.md"
+        },
+        {
+          "from": "../indizes/aufgaben/nachweise-pruefen.md",
+          "to": "ec5e9a8d6096-nachweise-pruefen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/qualitaet-pruefen.md",
+          "to": "4c00f8f7f430-qualitaet-pruefen.md"
+        },
+        {
+          "from": "../../profile/pruefnachweise/0.1.0/profil.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../docs/de/architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        },
+        {
+          "from": "../../beispiele/synthetisch/quellenbefunde/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../beispiele/synthetisch/quellenbefunde/erwartungen.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/4500afc35873-notariat.md",
+      "target": "documents/4500afc35873-notariat.md",
+      "sha256": "9bd751485183f3d1977fc312620a81709a9838f4eb9a15c704b50569b216a682",
+      "bytes": 1037,
+      "originalSha256": "23f418eefb5f1fceb21e14635c23c713b7fba58929d7686ee670e38efe4f1906",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/496f34660a14-personen-nachlass-roadmap.md",
+      "target": "documents/496f34660a14-personen-nachlass-roadmap.md",
+      "sha256": "ca020ebaf0aeb6900d630c79832af93054b75c9947cf629ff597e6061036dc40",
+      "bytes": 26022,
+      "originalSha256": "c75c724718ca3d347a014ca84477ac39033bfe929b2da80f17a0847eaf95da68",
+      "linkRebasing": [
+        {
+          "from": "../GANTT.md",
+          "to": "../../roadmap/GANTT.md"
+        },
+        {
+          "from": "../../docs/de/architektur/gemeinsamer-sdlc.md",
+          "to": "d077a150af80-gemeinsamer-sdlc.md"
+        },
+        {
+          "from": "../../docs/de/architektur/quellanbindungen-und-analyse.md",
+          "to": "5c53d659af0b-quellanbindungen-und-analyse.md"
+        },
+        {
+          "from": "../../docs/de/architektur/lebenszyklus-arbeitsraeume.md",
+          "to": "0c32c4bfd05c-lebenszyklus-arbeitsraeume.md"
+        },
+        {
+          "from": "../../docs/de/architektur/ereignisszenarien.md",
+          "to": "d4846abf4202-ereignisszenarien.md"
+        },
+        {
+          "from": "../../docs/de/piloten/referenzpruefer-benutzung.md",
+          "to": "674613048d69-referenzpruefer-benutzung.md"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/browserpruefung.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/funktionspruefung-013.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../docs/de/architektur/sac8-arbeitsbereiche.md",
+          "to": "b96d92c14611-sac8-arbeitsbereiche.md"
+        },
+        {
+          "from": "../../docs/de/architektur/sharepoint-ablagestruktur.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../docs/de/recherche/autofill-referenzdaten-und-adresshistorie-20261030.md",
+          "to": "aaea6eec72c8-autofill-referenzdaten-und-adresshistorie-20261030.md"
+        },
+        {
+          "from": "../../docs/de/architektur/rechtsregelpilot-erbausschlagung.md",
+          "to": "16aa74c60fc8-rechtsregelpilot-erbausschlagung.md"
+        },
+        {
+          "from": "../../anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        },
+        {
+          "from": "../../docs/de/architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/4a65d4241760-vermoegensverwaltung.md",
+      "target": "documents/4a65d4241760-vermoegensverwaltung.md",
+      "sha256": "0164ca5e822cf11200db2cb2a1efb93f657f579584e023318050e2fa37324524",
+      "bytes": 747,
+      "originalSha256": "342e21204e988be88e25b31bad81ae7d2ac5cded175e8c1591cc075117b1be72",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/4c00f8f7f430-qualitaet-pruefen.md",
+      "target": "documents/4c00f8f7f430-qualitaet-pruefen.md",
+      "sha256": "c912605fa8a5012be55264e29eff6f5a0e691124e82ea7d5e705c3f558cd5659",
+      "bytes": 1225,
+      "originalSha256": "3d383fce770dd310de07c9742c85817e01a7ed86b92cd3068cb991fd992bc8c2",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/4e4baaeafce1-modellqualitaet.md",
+      "target": "documents/4e4baaeafce1-modellqualitaet.md",
+      "sha256": "c60b35562bf0e1a4accedd1a34b57ea853c4608c99a960ed3d245770c7259779",
+      "bytes": 1138,
+      "originalSha256": "c22f8b7c485211ccf0573de1bba31055cca723e07a0b1f4cd288dcc38ba467d4",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/5634b2d4327b-README.md",
+      "target": "documents/5634b2d4327b-README.md",
+      "sha256": "4b3984426b6ffc175ff1b706eed27575a3d711d403fa7a0db58bdc1ffcbaea58",
+      "bytes": 826,
+      "originalSha256": "9bc344cf475331275bce647fdfcfecc72c3c49ddb7f0f8ba3ee153ddf8297459",
+      "linkRebasing": [
+        {
+          "from": "bekleidungsberatung.md",
+          "to": "d41f4071396d-bekleidungsberatung.md"
+        },
+        {
+          "from": "fahrzeugbewertung.md",
+          "to": "0fc7fe53878c-fahrzeugbewertung.md"
+        },
+        {
+          "from": "modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "notariat.md",
+          "to": "4500afc35873-notariat.md"
+        },
+        {
+          "from": "rechtsanwaltschaft.md",
+          "to": "ce82a82d8a8f-rechtsanwaltschaft.md"
+        },
+        {
+          "from": "vermoegensverwaltung.md",
+          "to": "4a65d4241760-vermoegensverwaltung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/5b8e78d9069c-recht.md",
+      "target": "documents/5b8e78d9069c-recht.md",
+      "sha256": "f2b82757f4486ebe0f688999585822429d928ffd5ca039952cc17034eb37387f",
+      "bytes": 1061,
+      "originalSha256": "f023f990a09041175312de4d342ccd37f63d29b4d8721383df35a8d3d78d04c5",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/5c53d659af0b-quellanbindungen-und-analyse.md",
+      "target": "documents/5c53d659af0b-quellanbindungen-und-analyse.md",
+      "sha256": "0b6842dae515492e0b9452277b071c7d85768483c0b7fe9479c5b64c06674560",
+      "bytes": 14515
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/5ca3a1caf7b4-mehrsprachige-werte.md",
+      "target": "documents/5ca3a1caf7b4-mehrsprachige-werte.md",
+      "sha256": "5e177b92ec0665c6132f8405fec5c0d6845f5a623ff72c5f8231365a7137a523",
+      "bytes": 11294
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/5e1851ff71a3-README.md",
+      "target": "documents/5e1851ff71a3-README.md",
+      "sha256": "29fe8f987c0028b03e59f94bb6ab73964dbd86385e260fb6f39927e54c12cb5f",
+      "bytes": 735,
+      "originalSha256": "367b0da853109586bfc4bf7b5a3769b61bd24e08ea68ee4ea2fb54625875d64f",
+      "linkRebasing": [
+        {
+          "from": "AGPL-3.0-or-later.txt",
+          "to": "../../LICENSES/AGPL-3.0-or-later.txt"
+        },
+        {
+          "from": "CC-BY-4.0.txt",
+          "to": "../../LICENSES/CC-BY-4.0.txt"
+        },
+        {
+          "from": "../NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "../NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "../AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/639c480a0893-fachmodule-und-versionen.md",
+      "target": "documents/639c480a0893-fachmodule-und-versionen.md",
+      "sha256": "d173e4bff7b7dc7d6f0e74aadfeaf8694b1c20cb05760c46c38d2e47e94a22a0",
+      "bytes": 15025,
+      "originalSha256": "3103f2cdb6ac60523313e4f9682087135e911f9396f3817954cc2049ca7f332e",
+      "linkRebasing": [
+        {
+          "from": "../../../pakete/0.1.0/README.md",
+          "to": "../../pakete/0.1.0/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/65c0c27b1a51-erbausschlagung.md",
+      "target": "documents/65c0c27b1a51-erbausschlagung.md",
+      "sha256": "ca3034de14349b7a02f61d52b1862d55a0a75b0b624a0cc2ac2fabe2b7e5d203",
+      "bytes": 2135,
+      "originalSha256": "1580ff55804cd7a7295fb98510fdef9c3e1f1cf9249e1b8987fabc85d68f240d",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/rollen/notariat.md",
+          "to": "4500afc35873-notariat.md"
+        },
+        {
+          "from": "../indizes/rollen/rechtsanwaltschaft.md",
+          "to": "ce82a82d8a8f-rechtsanwaltschaft.md"
+        },
+        {
+          "from": "../indizes/aufgaben/modelldaten-austauschen.md",
+          "to": "efa0e8b446f4-modelldaten-austauschen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/nachweise-pruefen.md",
+          "to": "ec5e9a8d6096-nachweise-pruefen.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/66971e6c5a32-vermoegen-finanzen.md",
+      "target": "documents/66971e6c5a32-vermoegen-finanzen.md",
+      "sha256": "5ee609c7d5eeada1fe457d6c9394e3de972b08f85207f71a3a52a406bd9ef976",
+      "bytes": 1070,
+      "originalSha256": "175d4533ae10cf837781f9ac6b2209131355f09d9cdf4abe5454b60be407db66",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/674613048d69-referenzpruefer-benutzung.md",
+      "target": "documents/674613048d69-referenzpruefer-benutzung.md",
+      "sha256": "7de5ea289690c6f55adef205cf606ec9bfc14037dbc7acd0916ef12416cd87a2",
+      "bytes": 11301,
+      "originalSha256": "938e044210bf4325068b5c9565cc3f7b72cc3443639a248377af5977b081bf5e",
+      "linkRebasing": [
+        {
+          "from": "../../../scripts/pruefe_referenzpruefer_browser.cjs",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/referenzpilot-20261030/funktionspruefung-013.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/67c06a794db1-erbrecht-nachlass.md",
+      "target": "documents/67c06a794db1-erbrecht-nachlass.md",
+      "sha256": "a06e8992e1e518863705894eb1967b0a6598dca1eb6d58a648604e9862e18399",
+      "bytes": 1047,
+      "originalSha256": "b317d01f0083b3b8db1c7114f5919aa54f8e96d27569be52b7f8e8361bc3a134",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "recht.md",
+          "to": "5b8e78d9069c-recht.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/687adcef7956-bekleidung.md",
+      "target": "documents/687adcef7956-bekleidung.md",
+      "sha256": "b0739af8a3aa6f5cbaa55149b151bf2cf46862801903322032ca46f78b63857d",
+      "bytes": 1061,
+      "originalSha256": "e4f6a46521d2666e3f0eb50abff1bc57ea0dd3b1fe4cf177aa6dede57c1c7926",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "../../katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/6982af37d3e1-README.md",
+      "target": "documents/6982af37d3e1-README.md",
+      "sha256": "02af5c5d63bbf8d6c746d4453fcf50a564438b14f0dd411a92b03ae27287c882",
+      "bytes": 798,
+      "originalSha256": "935ca31feb6098cfaf18248bdfdcc945fb9f379ed70092ad03302def1415c7a0",
+      "linkRebasing": [
+        {
+          "from": "bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "recht.md",
+          "to": "5b8e78d9069c-recht.md"
+        },
+        {
+          "from": "fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "recht.md",
+          "to": "5b8e78d9069c-recht.md"
+        },
+        {
+          "from": "vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/752e275fc555-fallkatalog-und-navigation.md",
+      "target": "documents/752e275fc555-fallkatalog-und-navigation.md",
+      "sha256": "64045a40388f97f58cd7abe161f3f002c2007bca2c02f7761e122c4c08332971",
+      "bytes": 10223,
+      "originalSha256": "a69c8cce4b675126bddb5657c3e607bcc0ffb381a7e24275415567ccadb5ab3d",
+      "linkRebasing": [
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        },
+        {
+          "from": "../../../anwendungsfaelle/katalog/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/fallkatalog/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/fallkatalog.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/77c26c8e01e6-README.md",
+      "target": "documents/77c26c8e01e6-README.md",
+      "sha256": "0cbf1a06b3b4f9577a36ad9037063a4094576f71175a8567525346a80ceecb83",
+      "bytes": 2967,
+      "originalSha256": "9b6a9d65ae58ea77fd113625dc2e96c2f1a4e0f77bff215f7ac8a49e6b6b42e5",
+      "linkRebasing": [
+        {
+          "from": "knowledge.ttl",
+          "to": "e65a48390d9e-knowledge.ttl"
+        },
+        {
+          "from": "output-paths.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "migration-baseline.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "regelstruktur-design.md",
+          "to": "32545c1c1bcf-regelstruktur-design.md"
+        },
+        {
+          "from": "regelaufteilung-20261018.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "project.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/7c49b563037c-bestand-historie.md",
+      "target": "documents/7c49b563037c-bestand-historie.md",
+      "sha256": "a59ce5ccccbf3d26d35fe44abbd42c2b754133a194ef187004eed4d6f2f48cc4",
+      "bytes": 1155,
+      "originalSha256": "b21ffa47a0fc7bdc0a77de56c2816d5419553e0ace4410fd3fdcf4bc03892230",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../../katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/7dfa0a46f751-GANTT.md",
+      "target": "documents/7dfa0a46f751-GANTT.md",
+      "sha256": "7f51dd2bd2f5b4e74da2e08168b6437c5dcbd97764657e3abfb84d0ac8bdea3d",
+      "bytes": 1351,
+      "originalSha256": "cabab8f0cf55c9ac878c7bb718f8ddf70563be90b7c4b1d27e148faaf8b4f7f0",
+      "linkRebasing": [
+        {
+          "from": "de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        },
+        {
+          "from": "../docs/de/projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "../docs/de/architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "../docs/de/architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "../docs/de/architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/7f1dc9900e6c-werte-bestimmen.md",
+      "target": "documents/7f1dc9900e6c-werte-bestimmen.md",
+      "sha256": "ee233b27e19c3c4af5b5f1ec1aea2cf0863253958fe3cb59deac3f6ec73e38e8",
+      "bytes": 944,
+      "originalSha256": "51a9832513d772b7ce6b9ba63944abdea9ebbb02029df92e8718173c3172c450",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/7fd72e21c32b-p0-schema-pilot.md",
+      "target": "documents/7fd72e21c32b-p0-schema-pilot.md",
+      "sha256": "add6c973b0d4ea447aa48fa54df37f5aae4f97741b0a172a0750e33545fc925e",
+      "bytes": 9790,
+      "originalSha256": "2a9fff33609d48bb8cb41644636b5f65e56e1684b9435f85cae44b70d5bdba46",
+      "linkRebasing": [
+        {
+          "from": "p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/8041308494c8-zeit-und-bewertungen.md",
+      "target": "documents/8041308494c8-zeit-und-bewertungen.md",
+      "sha256": "1bd84a09c78506ec9b7c50c3a759f9e321038a42c04a625ab17e6f1b8d9a50ac",
+      "bytes": 13820,
+      "originalSha256": "f44c55e62bbde745b5f44be9e9d5d9dd0487cdfb49b0ae1efecde9e5ebbbba90",
+      "linkRebasing": [
+        {
+          "from": "p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/87ca1cc3a709-quellenbefunde-und-pruefnachweise.md",
+      "target": "documents/87ca1cc3a709-quellenbefunde-und-pruefnachweise.md",
+      "sha256": "81770b1b5879974384217f9f84714b93a5db2cf213917e3f9e5bd357e79e89c3",
+      "bytes": 12076,
+      "originalSha256": "1fd4851cbc95b3c59c7ca8f455ef42b930fc200e3bb1eb3c8425b1f86c48d840",
+      "linkRebasing": [
+        {
+          "from": "../../../vertraege/pruefnachweise/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../profile/pruefnachweise/0.1.0/profil.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/quellenbefunde/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/quellenbefunde/erwartungen.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/pruefe_pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../abbildungen/formate/pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/pruefnachweise-20261018/nachweis.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/pruefnachweise-20261018/laufbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/87f12a5542bd-berufsregister-und-gerichte.md",
+      "target": "documents/87f12a5542bd-berufsregister-und-gerichte.md",
+      "sha256": "28a9238a9bb272c231136a74c3821efcfbde9d2354acd175b1b53502f67b1c6e",
+      "bytes": 4477,
+      "originalSha256": "00469972e4471a1d96ab8df27128eee643ec7600728e31f9a8168864d09a1656",
+      "linkRebasing": [
+        {
+          "from": "../../../profile/referenzpruefung/0.1.0/berufsregister-und-gerichte.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/8c236fb88e84-akzeptanz.md",
+      "target": "documents/8c236fb88e84-akzeptanz.md",
+      "sha256": "66d778c8cd54dfa75018e13d8717386d4dfb6877502309232da629fcc0f23f3f",
+      "bytes": 6762,
+      "originalSha256": "94dfd8e8783441ac32bc9b58490c639f2d107ec02d7cbf5abcb211e29529f619",
+      "linkRebasing": [
+        {
+          "from": "architektur/rechtsregelpilot-erbausschlagung.md",
+          "to": "16aa74c60fc8-rechtsregelpilot-erbausschlagung.md"
+        },
+        {
+          "from": "projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/8ff2f21dddb2-README.md",
+      "target": "documents/8ff2f21dddb2-README.md",
+      "sha256": "6f9146d2847ea90f4312cd4160702d385f828f676419e6cb0cfbd79cc73f27f7",
+      "bytes": 893,
+      "originalSha256": "fda2b08ebe098187b7275719245c0464ec7dc4ca93cc6b425c71d6e1f10519a3",
+      "linkRebasing": [
+        {
+          "from": "bestand-historie.md",
+          "to": "7c49b563037c-bestand-historie.md"
+        },
+        {
+          "from": "werte-bestimmen.md",
+          "to": "7f1dc9900e6c-werte-bestimmen.md"
+        },
+        {
+          "from": "qualitaet-pruefen.md",
+          "to": "4c00f8f7f430-qualitaet-pruefen.md"
+        },
+        {
+          "from": "modelldaten-austauschen.md",
+          "to": "efa0e8b446f4-modelldaten-austauschen.md"
+        },
+        {
+          "from": "nachweise-pruefen.md",
+          "to": "ec5e9a8d6096-nachweise-pruefen.md"
+        },
+        {
+          "from": "szenarien-pruefen.md",
+          "to": "39390a3c6548-szenarien-pruefen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/915e89920d3a-p0-weltmodell.md",
+      "target": "documents/915e89920d3a-p0-weltmodell.md",
+      "sha256": "2704296aac3fa2f1718346117dacab791fa606a2102aa1c3097c1610de542768",
+      "bytes": 12672,
+      "originalSha256": "98b3b26ea53e52c506edcb1ef61a306e407e2ed398c5f0e5135026c7b6e5a834",
+      "linkRebasing": [
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "../../../roadmap/de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        },
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        },
+        {
+          "from": "p0-schema-pilot.md",
+          "to": "../../docs/de/architektur/p0-schema-pilot.md"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "../projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "../akzeptanz.md",
+          "to": "../../docs/de/akzeptanz.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/9588c1aaea66-instructions.ttl",
+      "target": "documents/9588c1aaea66-instructions.ttl",
+      "sha256": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "bytes": 2207
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/9f746ed1b7df-p0-gesamt.md",
+      "target": "documents/9f746ed1b7df-p0-gesamt.md",
+      "sha256": "c86c7054a8f0343d3dea871566168144701c5110a3c6bbef06f616c255fb3d78",
+      "bytes": 1805,
+      "originalSha256": "ec2e9392d5ec32806b8286194226b733b77c7cc81ee03ce96be0b7263f201726",
+      "linkRebasing": [
+        {
+          "from": "../indizes/ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../indizes/ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../indizes/ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../indizes/ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "../indizes/rollen/modellentwicklung.md",
+          "to": "23b2814fdd67-modellentwicklung.md"
+        },
+        {
+          "from": "../indizes/aufgaben/modelldaten-austauschen.md",
+          "to": "efa0e8b446f4-modelldaten-austauschen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/qualitaet-pruefen.md",
+          "to": "4c00f8f7f430-qualitaet-pruefen.md"
+        },
+        {
+          "from": "../indizes/aufgaben/szenarien-pruefen.md",
+          "to": "39390a3c6548-szenarien-pruefen.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/a6fe948fa436-projekt.md",
+      "target": "documents/a6fe948fa436-projekt.md",
+      "sha256": "d07368779b4e2b42f41d6ee0aa5a9ab28d67218a951ad5adbba726282882839f",
+      "bytes": 28061,
+      "originalSha256": "efc60d0c41fb53494faa4cbc0aa9508dcb1e80e2bc6aa90b8ed40fee380f0503",
+      "linkRebasing": [
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "architektur/gemeinsamer-sdlc.md",
+          "to": "d077a150af80-gemeinsamer-sdlc.md"
+        },
+        {
+          "from": "architektur/quellanbindungen-und-analyse.md",
+          "to": "5c53d659af0b-quellanbindungen-und-analyse.md"
+        },
+        {
+          "from": "architektur/lebenszyklus-arbeitsraeume.md",
+          "to": "0c32c4bfd05c-lebenszyklus-arbeitsraeume.md"
+        },
+        {
+          "from": "architektur/ereignisszenarien.md",
+          "to": "d4846abf4202-ereignisszenarien.md"
+        },
+        {
+          "from": "architektur/referenzpruefer-pilot.md",
+          "to": "d52fc657b13a-referenzpruefer-pilot.md"
+        },
+        {
+          "from": "architektur/lebenswelt-und-dokumentpruefung.md",
+          "to": "ac6e3044076b-lebenswelt-und-dokumentpruefung.md"
+        },
+        {
+          "from": "architektur/berufsregister-und-gerichte.md",
+          "to": "87f12a5542bd-berufsregister-und-gerichte.md"
+        },
+        {
+          "from": "piloten/referenzpruefer-benutzung.md",
+          "to": "674613048d69-referenzpruefer-benutzung.md"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/browserpruefung.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/funktionspruefung-013.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/sharepoint-ablagestruktur.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/sharepoint-struktur-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/sac8-arbeitsbereiche.md",
+          "to": "b96d92c14611-sac8-arbeitsbereiche.md"
+        },
+        {
+          "from": "../../nachweise/sac8-arbeitsraum-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "recherche/autofill-referenzdaten-und-adresshistorie-20261030.md",
+          "to": "aaea6eec72c8-autofill-referenzdaten-und-adresshistorie-20261030.md"
+        },
+        {
+          "from": "architektur/rechtsregelpilot-erbausschlagung.md",
+          "to": "16aa74c60fc8-rechtsregelpilot-erbausschlagung.md"
+        },
+        {
+          "from": "architektur/fallkatalog-und-navigation.md",
+          "to": "752e275fc555-fallkatalog-und-navigation.md"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        },
+        {
+          "from": "../../nachweise/pruefnachweise-20261018/nachweis.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../rdf/regelstruktur-design.md",
+          "to": "32545c1c1bcf-regelstruktur-design.md"
+        },
+        {
+          "from": "akzeptanz.md",
+          "to": "../../docs/de/akzeptanz.md"
+        },
+        {
+          "from": "architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "architektur/fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "anwendungsfaelle/erbausschlagung.md",
+          "to": "../../docs/de/anwendungsfaelle/erbausschlagung.md"
+        },
+        {
+          "from": "architektur/p0-schema-pilot.md",
+          "to": "../../docs/de/architektur/p0-schema-pilot.md"
+        },
+        {
+          "from": "architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/aaea6eec72c8-autofill-referenzdaten-und-adresshistorie-20261030.md",
+      "target": "documents/aaea6eec72c8-autofill-referenzdaten-und-adresshistorie-20261030.md",
+      "sha256": "9452facfcf464bd504408516af09a9c3353cc6584edff0ffaa44a207849fc742",
+      "bytes": 21668,
+      "originalSha256": "c330f9c404a05e26f51d4cc924900553fb55dd90cf5b951bbb12c179beed3f36",
+      "linkRebasing": [
+        {
+          "from": "sharepoint-freigaben-und-performance-20261030.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "../architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/ac6e3044076b-lebenswelt-und-dokumentpruefung.md",
+      "target": "documents/ac6e3044076b-lebenswelt-und-dokumentpruefung.md",
+      "sha256": "d70fcc98c4b226b6759dbf43a68dcade800a227f4401005aeec1540fc1370c51",
+      "bytes": 10063
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/b6eda56b81bc-AGENTS.md",
+      "target": "documents/b6eda56b81bc-AGENTS.md",
+      "sha256": "97863c7a95bb55ce02ef2e306cb0c4e821a88074e95d5af230d398f4763b7060",
+      "bytes": 1119
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/b96d92c14611-sac8-arbeitsbereiche.md",
+      "target": "documents/b96d92c14611-sac8-arbeitsbereiche.md",
+      "sha256": "59aa8acb61a9d7d96bd4d2d299577d36f5f4526adbfa2a87a620a3b1250dd785",
+      "bytes": 8330,
+      "originalSha256": "da9dfdf80927a8726e41397710ff118fabe737c5c587029a8789bb93c1d45e54",
+      "linkRebasing": [
+        {
+          "from": "../../../profile/speicherziele/sharepoint/arbeitsbereiche-0.1.0.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/sac8_arbeitsstand.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/sac8_arbeitsstand_graph.ps1",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/sac8_kanaele.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../tests/test_sac8_kanaele.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/sac8-arbeitsraum-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/c54a3a72644a-README.md",
+      "target": "documents/c54a3a72644a-README.md",
+      "sha256": "a1b368475b7545ce7269eaf89b1fca0a8b0c73fa0c70833b6372f587fbb47d74",
+      "bytes": 2003
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/c5d9df3dfb06-README.md",
+      "target": "documents/c5d9df3dfb06-README.md",
+      "sha256": "83ba5ed339d7a8b78b5bd0d0e2af6d7210b6ed1dde8f4ac3639c881928315819",
+      "bytes": 2380
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/ce82a82d8a8f-rechtsanwaltschaft.md",
+      "target": "documents/ce82a82d8a8f-rechtsanwaltschaft.md",
+      "sha256": "5a49b6e5beae1cf98fcad575246e5ebfb8d033ed808feccfff732edb8e090f08",
+      "bytes": 1047,
+      "originalSha256": "3cd28e23386ae7349c24efb3559782b271dbb3b4bbc81b20f8f66f86c8216b69",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/d077a150af80-gemeinsamer-sdlc.md",
+      "target": "documents/d077a150af80-gemeinsamer-sdlc.md",
+      "sha256": "6ba20aebdc6e9dc737cfabb25ce350cfafdbf39ec937ca140b5a1bd7fe26f8f5",
+      "bytes": 22303,
+      "originalSha256": "6657d23a0878966373baf95f5b09c46ac56820cb312276db1cad05ece3e70388",
+      "linkRebasing": [
+        {
+          "from": "../../../vertraege/sdlc/0.1.1/vertrag.ttl",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../register/integrationsrelease-2026-11-05.ttl",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/sdlc-2026-11-03/ist-manifest.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/lebenszyklus/1.0.0/vertrag.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/eingangsverwaltung/1.0.0/vertrag.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/module/0.1.0/vertrag.schema.json",
+          "to": "../../vertraege/module/0.1.0/vertrag.schema.json"
+        },
+        {
+          "from": "../../../vertraege/pruefnachweise/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/d41f4071396d-bekleidungsberatung.md",
+      "target": "documents/d41f4071396d-bekleidungsberatung.md",
+      "sha256": "64ddbdbf2d370c4baabefdf637ef38734d1e273e6ab06ca0bcd79c9de335ddb9",
+      "bytes": 737,
+      "originalSha256": "349da1b3a49b571e246d80a514f989137eab4a446bcbaf279cea2c5a624f99d4",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "../../katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/d4846abf4202-ereignisszenarien.md",
+      "target": "documents/d4846abf4202-ereignisszenarien.md",
+      "sha256": "10b6a9f4a8236a7ba8b17a76a1187ac9a89649accced06bb390915fb871e0a91",
+      "bytes": 10963,
+      "originalSha256": "4447fff8ddfd7f21fff8a10d28271c38a9f2e9b0afe29de596cc096bac081aca",
+      "linkRebasing": [
+        {
+          "from": "../../../profile/lebenswelt/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/ereignisszenarien/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/ereignisszenarien/fall.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/ereignisszenarien.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/ereignisszenarien-20261031/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/ereignisszenarien-20261031/projektion-A.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/ereignisszenarien-20261031/projektion-B.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/d52fc657b13a-referenzpruefer-pilot.md",
+      "target": "documents/d52fc657b13a-referenzpruefer-pilot.md",
+      "sha256": "7ad8676e410166a97613a6cc07cfd0dd520dda4dce546adda6d89401908027ef",
+      "bytes": 19534,
+      "originalSha256": "3b235580a0fa8d3b7bfad8f658d4b0dcfebdd12b893196cb0516cd5726eca60a",
+      "linkRebasing": [
+        {
+          "from": "../../../nachweise/referenzpilot-20261030/browserpruefung.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/referenzpilot-20261030/funktionspruefung-013.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/d7a7d749359a-shapes.ttl",
+      "target": "documents/d7a7d749359a-shapes.ttl",
+      "sha256": "c3cf6f30196503b1d6d00e20af3d0e61bfb26f9f54d5c979328b2e777838ea4a",
+      "bytes": 4899
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/e414d6c19542-erbausschlagung.md",
+      "target": "documents/e414d6c19542-erbausschlagung.md",
+      "sha256": "f4ea0c0d3fb50c4a585a0d583859c37bf206534a9e376b2d5a72d0f5d4a9e75c",
+      "bytes": 8671
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/e65a48390d9e-knowledge.ttl",
+      "target": "documents/e65a48390d9e-knowledge.ttl",
+      "sha256": "3a8f009db9d33789754cfda0956aa715a923c897308a06a12041155673b6980d",
+      "bytes": 245490,
+      "originalSha256": "99b364c889111156c242c1584ec003d6fa3897e2bc68d3ec3b893710a70a8907",
+      "linkRebasing": [
+        {
+          "from": "docs/de/architektur/fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "pakete/0.1.1/README.md",
+          "to": "../../pakete/0.1.1/README.md"
+        },
+        {
+          "from": "anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        },
+        {
+          "from": "docs/de/architektur/gemeinsamer-sdlc.md",
+          "to": "d077a150af80-gemeinsamer-sdlc.md"
+        },
+        {
+          "from": "docs/de/projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "modelle/kern/modell.schema.json",
+          "to": "../../modelle/kern/modell.schema.json"
+        },
+        {
+          "from": "docs/de/architektur/p0-schema-pilot.md",
+          "to": "../../docs/de/architektur/p0-schema-pilot.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "docs/de/architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "docs/de/anwendungsfaelle/erbausschlagung.md",
+          "to": "../../docs/de/anwendungsfaelle/erbausschlagung.md"
+        },
+        {
+          "from": "docs/de/architektur/fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "docs/de/architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        },
+        {
+          "from": "roadmap/de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        },
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "roadmap/GANTT.md",
+          "to": "../../roadmap/GANTT.md"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "architektur/rechtsregelpilot-erbausschlagung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "projekt.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/mehrsprachige-werte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../architektur/zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../architektur/p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../architektur/p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/pruefe_pilot.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../tests/test_pilot.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../pakete/0.1.0/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../anwendungsfaelle/katalog/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/fallkatalog/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/fallkatalog.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../modelle/kern/modell.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../modelle/kern/begriffe.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../register/module.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../profile/anwendungsfaelle/p0-pilot.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../requirements.txt",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/modellvertrag.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../abbildungen/formate/rdf.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../abbildungen/formate/vokabular.ttl",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../abbildungen/formate/p0-rdf.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/p0-pilot.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/p0-erwartungen.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "fachmodule-und-versionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../roadmap/de/personen-nachlass-roadmap.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-schema-pilot.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../projekt.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../akzeptanz.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../vertraege/pruefnachweise/0.1.0/vertrag.schema.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../profile/pruefnachweise/0.1.0/profil.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/quellenbefunde/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../beispiele/synthetisch/quellenbefunde/erwartungen.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../scripts/pruefe_pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../abbildungen/formate/pruefnachweise.py",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/pruefnachweise-20261018/nachweis.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../nachweise/pruefnachweise-20261018/laufbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../anwendungsfaelle/erbausschlagung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "quellenbefunde-und-pruefnachweise.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "fachmodule-und-versionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../../anwendungsfaelle/README.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "mehrsprachige-werte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/gemeinsamer-sdlc.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/quellanbindungen-und-analyse.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/lebenszyklus-arbeitsraeume.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/ereignisszenarien.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/referenzpruefer-pilot.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/lebenswelt-und-dokumentpruefung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/berufsregister-und-gerichte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "piloten/referenzpruefer-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/browserpruefung.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/referenzpilot-20261030/funktionspruefung-013.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/sharepoint-ablagestruktur.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/sharepoint-struktur-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/sac8-arbeitsbereiche.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/sac8-arbeitsraum-20261030/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "recherche/autofill-referenzdaten-und-adresshistorie-20261030.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/rechtsregelpilot-erbausschlagung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/fallkatalog-und-navigation.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../nachweise/pruefnachweise-20261018/nachweis.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../../rdf/regelstruktur-design.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "akzeptanz.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/mehrsprachige-werte.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/fachmodule-und-versionen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "anwendungsfaelle/erbausschlagung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-schema-pilot.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-pilot-benutzung.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/p0-weltmodell.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architektur/zeit-und-bewertungen.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "docs/de/projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "roadmap/de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "77c26c8e01e6-README.md"
+        },
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "e65a48390d9e-knowledge.ttl"
+        },
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/ec5e9a8d6096-nachweise-pruefen.md",
+      "target": "documents/ec5e9a8d6096-nachweise-pruefen.md",
+      "sha256": "ab9689b0de1334b1e6c5db6e5b2d1eb1d9591af3b89a4e9bc5efbc7601e5f2ad",
+      "bytes": 1067,
+      "originalSha256": "06cca5d6046dff2fb1973dadd505bfcd0c996e8c93b084f91b6df4de580555f2",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/ee171dbc2826-README.md",
+      "target": "documents/ee171dbc2826-README.md",
+      "sha256": "59c2d184c782ca9b872615b79aa848c607af7e61e358f1f6e26633325ccc0ee0",
+      "bytes": 5702,
+      "originalSha256": "9a23c0a371c113247aa3b4b119a5c2a892cd808902f7c4ae335b64dcb2756f65",
+      "linkRebasing": [
+        {
+          "from": "docs/de/architektur/fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "pakete/0.1.1/README.md",
+          "to": "../../pakete/0.1.1/README.md"
+        },
+        {
+          "from": "anwendungsfaelle/README.md",
+          "to": "ff30bf676a1e-README.md"
+        },
+        {
+          "from": "docs/de/architektur/gemeinsamer-sdlc.md",
+          "to": "d077a150af80-gemeinsamer-sdlc.md"
+        },
+        {
+          "from": "docs/de/projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "modelle/kern/modell.schema.json",
+          "to": "../../modelle/kern/modell.schema.json"
+        },
+        {
+          "from": "docs/de/architektur/p0-schema-pilot.md",
+          "to": "../../docs/de/architektur/p0-schema-pilot.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "docs/de/architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md",
+          "to": "../../docs/de/anwendungsfaelle/zeitliche-referenzfaelle.md"
+        },
+        {
+          "from": "docs/de/anwendungsfaelle/erbausschlagung.md",
+          "to": "../../docs/de/anwendungsfaelle/erbausschlagung.md"
+        },
+        {
+          "from": "docs/de/architektur/fachmodule-und-versionen.md",
+          "to": "../../docs/de/architektur/fachmodule-und-versionen.md"
+        },
+        {
+          "from": "docs/de/architektur/quellenbefunde-und-pruefnachweise.md",
+          "to": "87ca1cc3a709-quellenbefunde-und-pruefnachweise.md"
+        },
+        {
+          "from": "roadmap/de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        },
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "roadmap/GANTT.md",
+          "to": "../../roadmap/GANTT.md"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        },
+        {
+          "from": "docs/de/architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/efa0e8b446f4-modelldaten-austauschen.md",
+      "target": "documents/efa0e8b446f4-modelldaten-austauschen.md",
+      "sha256": "0fbae68461eed7c2099c6fdc23e6dee9bb59bc6fd58434e931d6b1d3f0759e6e",
+      "bytes": 1531,
+      "originalSha256": "622d7f219ae73fbe09db3e6a35bd17cef640cfbfb29fd40d9f49dc32355fbe37",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "../../katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../../katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../../katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "../ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "../../katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "../ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "../ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "../ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "../ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/f711c61fb94e-zeitliche-referenzfaelle.md",
+      "target": "documents/f711c61fb94e-zeitliche-referenzfaelle.md",
+      "sha256": "e7a54b08bcfdde538f3aa6f4b30c39d9ba4effbf8db6a6ec74c8220636159170",
+      "bytes": 12873,
+      "originalSha256": "1a469c4b4349bca6ce2554b6f947f6cad7da1d3db35215862205dfe1f5e80d24",
+      "linkRebasing": [
+        {
+          "from": "../architektur/zeit-und-bewertungen.md",
+          "to": "../../docs/de/architektur/zeit-und-bewertungen.md"
+        },
+        {
+          "from": "../architektur/p0-weltmodell.md",
+          "to": "../../docs/de/architektur/p0-weltmodell.md"
+        },
+        {
+          "from": "../architektur/p0-pilot-benutzung.md",
+          "to": "../../docs/de/architektur/p0-pilot-benutzung.md"
+        },
+        {
+          "from": "../../../scripts/pruefe_pilot.py",
+          "to": "../../scripts/pruefe_pilot.py"
+        },
+        {
+          "from": "../../../tests/test_pilot.py",
+          "to": "../../tests/test_pilot.py"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/documents/ff30bf676a1e-README.md",
+      "target": "documents/ff30bf676a1e-README.md",
+      "sha256": "bf5d1d6d50e2df636b5302d776bc262bd866ebd28d57e8f385cd94b63427611a",
+      "bytes": 2591,
+      "originalSha256": "a160e008b9f6fd8251d0bd38b58fff3226c7438bd855f3d2dc14277efddb4c9f",
+      "linkRebasing": [
+        {
+          "from": "indizes/ressorts/README.md",
+          "to": "6982af37d3e1-README.md"
+        },
+        {
+          "from": "indizes/rollen/README.md",
+          "to": "5634b2d4327b-README.md"
+        },
+        {
+          "from": "indizes/aufgaben/README.md",
+          "to": "8ff2f21dddb2-README.md"
+        },
+        {
+          "from": "katalog/aktien.md",
+          "to": "13997d14499a-aktien.md"
+        },
+        {
+          "from": "indizes/ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "katalog/auto.md",
+          "to": "11d0e7f16ed0-auto.md"
+        },
+        {
+          "from": "indizes/ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "katalog/bekleidung.md",
+          "to": "1f798bab9488-bekleidung.md"
+        },
+        {
+          "from": "indizes/ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "katalog/erbausschlagung.md",
+          "to": "65c0c27b1a51-erbausschlagung.md"
+        },
+        {
+          "from": "indizes/ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "katalog/p0-gesamt.md",
+          "to": "9f746ed1b7df-p0-gesamt.md"
+        },
+        {
+          "from": "indizes/ressorts/bekleidung.md",
+          "to": "687adcef7956-bekleidung.md"
+        },
+        {
+          "from": "indizes/ressorts/fahrzeuge.md",
+          "to": "2906e758345d-fahrzeuge.md"
+        },
+        {
+          "from": "indizes/ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "indizes/ressorts/vermoegen-finanzen.md",
+          "to": "66971e6c5a32-vermoegen-finanzen.md"
+        },
+        {
+          "from": "katalog/quellenbefunde.md",
+          "to": "3d07baa0755c-quellenbefunde.md"
+        },
+        {
+          "from": "indizes/ressorts/erbrecht-nachlass.md",
+          "to": "67c06a794db1-erbrecht-nachlass.md"
+        },
+        {
+          "from": "indizes/ressorts/modellqualitaet.md",
+          "to": "4e4baaeafce1-modellqualitaet.md"
+        },
+        {
+          "from": "katalog/faelle.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/architektur/fallkatalog-und-navigation.md",
+          "to": "752e275fc555-fallkatalog-und-navigation.md"
+        },
+        {
+          "from": "../nachweise/fallkatalog-20261018/pruefbericht.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "7de0e393d1f4daa5bcb6cfbfd100212eec1d016325a175efdcbf429363535413",
+      "bytes": 9360
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/alte-betriebsregeln-ersetzen.md",
+      "target": "rules/alte-betriebsregeln-ersetzen.md",
+      "sha256": "5c3150b01877feba56a7dbc307cb8a1f249d62dc3701238d04bfc8759744b57b",
+      "bytes": 130
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/anwendungssprachen-offenlassen.md",
+      "target": "rules/anwendungssprachen-offenlassen.md",
+      "sha256": "f542a7635f27ae851e2d16d28869b52d8c47380a4562a1382b6e166287c9fca0",
+      "bytes": 78
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/anwendungsverantwortung-wahren.md",
+      "target": "rules/anwendungsverantwortung-wahren.md",
+      "sha256": "3e8af9956cd49c63cad4c856436629247350efbfd246c3dcbee34ff4d81ecb1e",
+      "bytes": 105
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/auftrag-und-board-dokumentieren.md",
+      "target": "rules/auftrag-und-board-dokumentieren.md",
+      "sha256": "ce7105fbf74733447fa9b2f65aedab5587c6afeed713aab1aa3e19b0d7ff3479",
+      "bytes": 221,
+      "originalSha256": "f2f6adff7978fa886fee21762f8ca3f91928680436fe2e52e9931f2abd466b3d",
+      "linkRebasing": [
+        {
+          "from": "docs/de/projekt.md",
+          "to": "../../docs/de/projekt.md"
+        },
+        {
+          "from": "roadmap/de/personen-nachlass-roadmap.md",
+          "to": "../../roadmap/de/personen-nachlass-roadmap.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/autorisierte-zugaenge-verwenden.md",
+      "target": "rules/autorisierte-zugaenge-verwenden.md",
+      "sha256": "a2a9651f447b7c8be4cf8c1378902a4baee19584e0970602a28394f1234be362",
+      "bytes": 44
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/begriffsebenen-trennen.md",
+      "target": "rules/begriffsebenen-trennen.md",
+      "sha256": "b7b07f172b3f841051bce294c4c67379efa22e9252bb05f7423f632ae0647a7e",
+      "bytes": 80
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/codelizenz-agpl.md",
+      "target": "rules/codelizenz-agpl.md",
+      "sha256": "324ae8cf76b3ae37c26a07eb4fdcdd0c02f07ca9a1c6a87253c680bafb1e15ed",
+      "bytes": 50
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/dateiversionierung-pruefgrenze.md",
+      "target": "rules/dateiversionierung-pruefgrenze.md",
+      "sha256": "224da7fc078b4f4d70436dccc3556f7a3ca6a6b4a25ee3f8bf0df159ca4a677a",
+      "bytes": 243
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/dokumentationslizenz-und-hinweise.md",
+      "target": "rules/dokumentationslizenz-und-hinweise.md",
+      "sha256": "c9c1efae8a744cd845c71d9b7aa47b7c51fd3d8332ee9d04df92b248c970b0d7",
+      "bytes": 94,
+      "originalSha256": "7a83b72c74f130c580a98d47574ccdbbb33cef611965efdaefb5d09ba204632c",
+      "linkRebasing": [
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "AUTHORS.md",
+          "to": "../../AUTHORS.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/dokumentmigration-direkt-vorbereiten.md",
+      "target": "rules/dokumentmigration-direkt-vorbereiten.md",
+      "sha256": "2ed7c96235b81f6b3435f70eb04895c815f818741cd783bcd3ff78f0ae7c1af0",
+      "bytes": 72
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/echtdaten-und-secrets-ausschliessen.md",
+      "target": "rules/echtdaten-und-secrets-ausschliessen.md",
+      "sha256": "58da8184a87d32f72ab1906cc370d2fce886ead17f2befea11b0a5ce9d9cf118",
+      "bytes": 122
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/entwicklung-ohne-git.md",
+      "target": "rules/entwicklung-ohne-git.md",
+      "sha256": "c5110e04b08714002e8849929b9b19e1aaf57fddfbd3aca2f7536b07a9a38ed4",
+      "bytes": 98
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/fachfreigaben-erhalten.md",
+      "target": "rules/fachfreigaben-erhalten.md",
+      "sha256": "3b167f667defc3dad802ae1f8095496e630d5b47d71b729521c5a25e1be8cf06",
+      "bytes": 53
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/fachmodell-eigenstaendig.md",
+      "target": "rules/fachmodell-eigenstaendig.md",
+      "sha256": "2052ca36179dddd704bca06b8cae76cb1f5008daf64e1d305db07d3b9467295f",
+      "bytes": 86
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/gemeinsame-dateiorte-erhalten.md",
+      "target": "rules/gemeinsame-dateiorte-erhalten.md",
+      "sha256": "cf1bfd9d24e7066e6c99f57277633a1637808c763c792fc4437fa2b4904d3ff1",
+      "bytes": 87
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/historische-herkunft-erhalten.md",
+      "target": "rules/historische-herkunft-erhalten.md",
+      "sha256": "6f15f951bf6a5a89e63f50310d9f5cb65deb0896907b69f99283a90744c41258",
+      "bytes": 160
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/implementierung-mit-designreview.md",
+      "target": "rules/implementierung-mit-designreview.md",
+      "sha256": "e94afcfb9c39564c596029bfef844eeb62a99a2bd85477fb143200f1f3cb8e7b",
+      "bytes": 184
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/inhalt-und-erwartungen-pruefen.md",
+      "target": "rules/inhalt-und-erwartungen-pruefen.md",
+      "sha256": "b55c641ac1244d2c161ba9cc670aa6f11a8e687e20ba201138c93735f652721f",
+      "bytes": 103
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/keine-parallelfassungen.md",
+      "target": "rules/keine-parallelfassungen.md",
+      "sha256": "55dbe237f6a4367d04b39b070540845acfaba2bedf4d1db9b96c8e25d6436b6a",
+      "bytes": 66
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/keine-remote-abschlussbedingung.md",
+      "target": "rules/keine-remote-abschlussbedingung.md",
+      "sha256": "e5d1d1accecc644cc02777385eb9f37f5da35883c47d50fe403a2c25e48c7f0e",
+      "bytes": 119
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/keine-unbeauftragte-anmeldung.md",
+      "target": "rules/keine-unbeauftragte-anmeldung.md",
+      "sha256": "4b83c8893142bd35839395b4bedd401bf1124f6b9160c952879a846325d5e248",
+      "bytes": 85
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/lokale-aenderungen-pruefen.md",
+      "target": "rules/lokale-aenderungen-pruefen.md",
+      "sha256": "fc0772760e7e00f5de8fa4f08b0709e8cdfe892cee08d4cec6f4984debcb146d",
+      "bytes": 118
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/lokaler-arbeitsabschluss.md",
+      "target": "rules/lokaler-arbeitsabschluss.md",
+      "sha256": "a61a11593c9cb21d41fc3f58d80d83529f3d5e9e74c07ec1cdfe7ec643b93814",
+      "bytes": 97
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/modellrepraesentationen-unterscheiden.md",
+      "target": "rules/modellrepraesentationen-unterscheiden.md",
+      "sha256": "67f225f4cc12e791f54056cf45dd53a1e5ffd77cb2b595ccc5ba9e85cab9ee0c",
+      "bytes": 67
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/naechsten-schritt-nennen.md",
+      "target": "rules/naechsten-schritt-nennen.md",
+      "sha256": "c5302236bd18d6d5d97383d36dff9fc5c9fd6acc5f1f2c1daef9292abe243975",
+      "bytes": 104
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/native-pflegequellen-erhalten.md",
+      "target": "rules/native-pflegequellen-erhalten.md",
+      "sha256": "ed304cc23fb0775060a352b4213ef977fd35052667f6bc2bc297a0dfa0aaae2f",
+      "bytes": 143
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/personenmerge-vermeiden.md",
+      "target": "rules/personenmerge-vermeiden.md",
+      "sha256": "e14d4af93f3f7dc850b211c1ffd09b21d5915f5d8ae28dacf425d12dec8da9b4",
+      "bytes": 67
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/projektordner-massgeblich.md",
+      "target": "rules/projektordner-massgeblich.md",
+      "sha256": "1d4693a2bc942176046132ba92db59dee19a203e6f71f7c4970618189548c496",
+      "bytes": 80
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/projektpflege-deutsch.md",
+      "target": "rules/projektpflege-deutsch.md",
+      "sha256": "4155a8ef59462222e7f3d4abd8140e62c195834c6a52844b92c7e424c240c8db",
+      "bytes": 98
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/projektstruktur-validieren.md",
+      "target": "rules/projektstruktur-validieren.md",
+      "sha256": "c69af764a8e2ec451f56a0e36b541da1eb34a704a53d4d33012181691d691faf",
+      "bytes": 93
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/projekttexte-deutsch.md",
+      "target": "rules/projekttexte-deutsch.md",
+      "sha256": "29f8c2f17ec6fd32584e8e7b23662b53bb05f2e27c7cfb83561da60623326863",
+      "bytes": 126
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/provideraktionen-beauftragen.md",
+      "target": "rules/provideraktionen-beauftragen.md",
+      "sha256": "f8b6bbcc03d17673af724457d023f41f36ea383bb278938bf23af9474a75d54a",
+      "bytes": 158
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/rdf-aenderungen-pruefen-uebernehmen.md",
+      "target": "rules/rdf-aenderungen-pruefen-uebernehmen.md",
+      "sha256": "d2454086b3a434f7738af5079c49decbb93fb3cc3a110826b98ab4db87531352",
+      "bytes": 133,
+      "originalSha256": "47cd1c6909a5a34e99598f45637f42ee51910e97cac2bbaaaa5a1ae493f07285",
+      "linkRebasing": [
+        {
+          "from": "rdf/README.md",
+          "to": "../documents/77c26c8e01e6-README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/rdf-pflegequelle.md",
+      "target": "rules/rdf-pflegequelle.md",
+      "sha256": "683cc8cb7eb294663834a58ff6900a40b703108adae66bbdf71765672bac7684",
+      "bytes": 117,
+      "originalSha256": "793c0ce9e731916a842922b947c6ff722ff81b79880726f69b926614db31bfa3",
+      "linkRebasing": [
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "../documents/e65a48390d9e-knowledge.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/releasepruefungen-erhalten.md",
+      "target": "rules/releasepruefungen-erhalten.md",
+      "sha256": "ff823503375e250a95016cef6b9b16a2e3aa5d4ba7a483a0eaa489e42b1b48f5",
+      "bytes": 180
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/sprachdimensionen-trennen.md",
+      "target": "rules/sprachdimensionen-trennen.md",
+      "sha256": "3d8346742626f4848212898dd7e1336aed94c03717518d75f129ef740613bfd5",
+      "bytes": 136,
+      "originalSha256": "f96f07fc4e1f0a105b2cd69b2d00bd096f1c98d752156a88d42fda9ddea046b8",
+      "linkRebasing": [
+        {
+          "from": "docs/de/architektur/mehrsprachige-werte.md",
+          "to": "../../docs/de/architektur/mehrsprachige-werte.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/sprachordner-verwenden.md",
+      "target": "rules/sprachordner-verwenden.md",
+      "sha256": "eee132e0b034567ddee9d7ef45777f7ee6f86772b3484b1aed6849729199029b",
+      "bytes": 118
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/sprachstruktur-erweiterbar.md",
+      "target": "rules/sprachstruktur-erweiterbar.md",
+      "sha256": "157639c1547edd873caa2be3b125230877fcf54fe9f7eb1c3626e1693d3fe5a3",
+      "bytes": 94
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/synthetische-referenzdaten.md",
+      "target": "rules/synthetische-referenzdaten.md",
+      "sha256": "c0a0543f3c4d90a2b00a6b08a2d9b1388f549666e6148f293904bded93aa2621",
+      "bytes": 37
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/textwerte-mit-sprachkennzeichen.md",
+      "target": "rules/textwerte-mit-sprachkennzeichen.md",
+      "sha256": "cbacd7e1d1c6418526e31fbe00fa6ca6fff302bcb7666160b4aca0a211a5f3d1",
+      "bytes": 177
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/turtle-serialisierung.md",
+      "target": "rules/turtle-serialisierung.md",
+      "sha256": "728d7f8b192d2416639a4a106ec7b422b11aaaf9cc60733ae28080eb602bd6e3",
+      "bytes": 36
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/unbekanntes-offenlassen.md",
+      "target": "rules/unbekanntes-offenlassen.md",
+      "sha256": "83082f5c63ed19f6160af0a53dafaf7daf8cb157481d6cfce4374c48b46b518e",
+      "bytes": 36
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/veroeffentlichung-pruefen.md",
+      "target": "rules/veroeffentlichung-pruefen.md",
+      "sha256": "7ac8819548f7ee1d0737298fb2b6b1ede4236d3b71edd6e8a1f20eaf0aa103bf",
+      "bytes": 128
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-schema-e3d2f422/rules/weitere-sprachen-beauftragen.md",
+      "target": "rules/weitere-sprachen-beauftragen.md",
+      "sha256": "e1084ff1da7860bc95719575ba87355c361fd1b3750c697d82ec42c076c3f57b",
+      "bytes": 108
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest."
+}

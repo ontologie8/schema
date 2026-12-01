@@ -1,0 +1,1 @@
+Auftrag, Scope, AC-IDs, Risiko, Plan und Validierung vor Änderungen dokumentieren. [Projektboard](../../docs/de/projekt.md) und [Roadmap](../../roadmap/de/personen-nachlass-roadmap.md) pflegen, wenn Scope oder Status betroffen ist.
